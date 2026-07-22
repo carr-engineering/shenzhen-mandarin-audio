@@ -1,11 +1,53 @@
-# Mandarin Pronunciation Audio Dataset
+<h1 align="center">Shenzhen Mandarin Audio</h1>
+<p align="center"><b>A curated Mandarin pronunciation audio dataset. Every syllable/tone combination, plus 6,700+ multi-syllable words.</b></p>
 
-Mandarin pronunciation audio curated and prepared for use in language learning applications.
+<div align="center">
+
+| | Opus 48k | AAC 48k |
+| --- | --- | --- |
+| Syllables — voice 1 | [![Download](https://img.shields.io/badge/⬇-download-2ea44f?style=for-the-badge)](https://github.com/Punpuf/shenzhen-mandarin-audio/releases/latest/download/syllables-voice1-opus-48k.zip) | [![Download](https://img.shields.io/badge/⬇-download-2ea44f?style=for-the-badge)](https://github.com/Punpuf/shenzhen-mandarin-audio/releases/latest/download/syllables-voice1-aac-48k.zip) |
+| Syllables — voice 2 | [![Download](https://img.shields.io/badge/⬇-download-2ea44f?style=for-the-badge)](https://github.com/Punpuf/shenzhen-mandarin-audio/releases/latest/download/syllables-voice2-opus-48k.zip) | [![Download](https://img.shields.io/badge/⬇-download-2ea44f?style=for-the-badge)](https://github.com/Punpuf/shenzhen-mandarin-audio/releases/latest/download/syllables-voice2-aac-48k.zip) |
+| Words (2+ syllables) | [![Download](https://img.shields.io/badge/⬇-download-2ea44f?style=for-the-badge)](https://github.com/Punpuf/shenzhen-mandarin-audio/releases/latest/download/words-opus-48k.zip) | [![Download](https://img.shields.io/badge/⬇-download-2ea44f?style=for-the-badge)](https://github.com/Punpuf/shenzhen-mandarin-audio/releases/latest/download/words-aac-48k.zip) |
+
+<sub>Rebuilt automatically on every commit to <code>main</code> · <a href="https://github.com/Punpuf/shenzhen-mandarin-audio/releases">all releases</a> · <a href="https://github.com/Punpuf/shenzhen-mandarin-audio">source</a></sub>
+
+</div>
+
+<p align="center">Audio sourced from <a href="https://data.gov.tw/dataset/5961">data.gov.tw</a> and <a href="https://github.com/hugolpz/audio-cmn">hugolpz/audio-cmn</a>. Pre-converted to compact, mobile-friendly formats.</p>
+<p align="center">Not affiliated with either project. See the licensing notes in each section below.</p>
+
+## Quick listen
+
+### Syllables
+
+| | Tone 1 | Tone 2 | Tone 3 | Tone 4 | Tone 5 (neutral) |
+| --- | --- | --- | --- | --- | --- |
+| **ma** | mā<br><audio controls src="syllables_voice1_aac_48k/ma1.m4a"></audio> | má<br><audio controls src="syllables_voice1_aac_48k/ma2.m4a"></audio> | mǎ<br><audio controls src="syllables_voice1_aac_48k/ma3.m4a"></audio> | mà<br><audio controls src="syllables_voice1_aac_48k/ma4.m4a"></audio> | ma<br><audio controls src="syllables_voice1_aac_48k/ma5.m4a"></audio> |
+| **ba** | bā<br><audio controls src="syllables_voice1_aac_48k/ba1.m4a"></audio> | bá<br><audio controls src="syllables_voice1_aac_48k/ba2.m4a"></audio> | bǎ<br><audio controls src="syllables_voice1_aac_48k/ba3.m4a"></audio> | bà<br><audio controls src="syllables_voice1_aac_48k/ba4.m4a"></audio> | ba<br><audio controls src="syllables_voice1_aac_48k/ba5.m4a"></audio> |
+| **shi** | shī<br><audio controls src="syllables_voice1_aac_48k/shi1.m4a"></audio> | shí<br><audio controls src="syllables_voice1_aac_48k/shi2.m4a"></audio> | shǐ<br><audio controls src="syllables_voice1_aac_48k/shi3.m4a"></audio> | shì<br><audio controls src="syllables_voice1_aac_48k/shi4.m4a"></audio> | shi<br><audio controls src="syllables_voice1_aac_48k/shi5.m4a"></audio> |
+| **li** | lī<br><audio controls src="syllables_voice1_aac_48k/li1.m4a"></audio> | lí<br><audio controls src="syllables_voice1_aac_48k/li2.m4a"></audio> | lǐ<br><audio controls src="syllables_voice1_aac_48k/li3.m4a"></audio> | lì<br><audio controls src="syllables_voice1_aac_48k/li4.m4a"></audio> | li<br><audio controls src="syllables_voice1_aac_48k/li5.m4a"></audio> |
+| **zi** | zī<br><audio controls src="syllables_voice1_aac_48k/zi1.m4a"></audio> | zí<br><audio controls src="syllables_voice1_aac_48k/zi2.m4a"></audio> | zǐ<br><audio controls src="syllables_voice1_aac_48k/zi3.m4a"></audio> | zì<br><audio controls src="syllables_voice1_aac_48k/zi4.m4a"></audio> | zi<br><audio controls src="syllables_voice1_aac_48k/zi5.m4a"></audio> |
+
+### Words
+
+| Word | Pinyin | Meaning | Audio |
+| --- | --- | --- | --- |
+| 朋友 | péng you | friend | <audio controls src="words_aac_48k/peng2_you5.m4a"></audio> |
+| 谢谢 | xiè xie | thank you | <audio controls src="words_aac_48k/xie4_xie5.m4a"></audio> |
+| 高兴 | gāo xìng | happy | <audio controls src="words_aac_48k/gao1_xing4.m4a"></audio> |
+| 半途而废 | bàn tú ér fèi | to give up halfway | <audio controls src="words_aac_48k/ban4_tu2_er2_fei4.m4a"></audio> |
+| 不知不觉 | bù zhī bù jué | unconsciously, without realizing | <audio controls src="words_aac_48k/bu4_zhi1_bu4_jue2.m4a"></audio> |
 
 ## Syllable pronunciation
 
 Per-syllable audio for two speakers, covering the full set of Mandarin
-syllable–tone combinations.
+syllable–tone combinations. Per-voice totals (1467 files each):
+
+| Set | Voice 1 (female) | Voice 2 (male) | Combined |
+| --- | --- | --- | --- |
+| Original (MP3/WAV) | 32.0 MiB | 33.2 MiB | 65.2 MiB |
+| **Opus 48k (libopus)** | 8.6 MiB | 8.4 MiB | **17.0 MiB** |
+| **AAC 48k (AAC-LC)** | 10.2 MiB | 9.8 MiB | **20.0 MiB** |
 
 ### Source & licensing
 
@@ -21,23 +63,13 @@ syllable–tone combinations.
 #### 1. Format conversion
 
 All clips were re-encoded to two compact, mobile-friendly formats, both at
-**48 kbps, mono, 24 kHz**:
-
-| Format | Container | Codec |
-| --- | --- | --- |
-| **Opus** | `.opus` | libopus |
-| **AAC** | `.m4a` | AAC-LC |
+48 kbps, mono, 24 kHz.
 
 #### 2. Tone-1 filename normalization
 
 In the source, **tone 1 is unmarked** (e.g. `F_a.mp3`, `F_ai.mp3`), while tones
 2–5 carry an explicit digit (`F_a2`, `F_a4`, `F_a5`). For consistency, every
-tone-1 file now carries an explicit **`1`**:
-
-```
-F_a.mp3   ->  a1.opus / a1.m4a
-F_ai.mp3  ->  ai1.opus / ai1.m4a
-```
+tone-1 file now carries an explicit **`1`**: `F_ai.mp3  ->  ai1.opus / ai1.m4a`
 
 #### 3. `ch5` → `q5` correction
 
@@ -45,15 +77,166 @@ The voice-1 (female) set originally contained a syllable `ch5` where the
 voice-2 (male) set had `q5`. Since the attached bopomofo list contains a
 listing for `q5` and not for `ch5`, the voice-1 file was corrected to `q5`.
 
+## Word pronunciation
+
+Whole-word audio for Mandarin words of **two or more syllables**, keyed by
+Hanyu Pinyin. Complements the syllable set above — single-character words are
+intentionally left to syllable-audio playback instead of duplicated here.
+
+### Source & licensing
+
+- **Source:** [`hugolpz/audio-cmn`](https://github.com/hugolpz/audio-cmn),
+  `96k/hsk` tier, pinned commit
+  [`ff9ed3d0c6`](https://github.com/hugolpz/audio-cmn/tree/ff9ed3d0c631195bd2c06f39450f3264c7124040).
+- **License: CC BY-SA** (share-alike) — a **different license** than the
+  syllable set above. Word recordings by Yue Tan (Shtooka `cmn-caen-tan`),
+  curated by Hugo Lopez.
+- **Attribution:** credit `hugolpz/audio-cmn`, Yue Tan, and Hugo Lopez when
+  redistributing. Because CC BY-SA is share-alike, any redistribution of this
+  word-audio subset must remain under CC BY-SA (or a compatible license).
+
+The original download is keyed by **hanzi** (e.g. `cmn-一下.mp3`), which
+doesn't identify a pronunciation on its own — the same hanzi can have more
+than one valid reading. And, keying by hanzi hinders that other words with
+the same pronunciation (homophones) reuse the audio files.
+
+### Processing applied
+
+#### 1. Hanzi → Pinyin mapping via CC-CEDICT
+
+Each hanzi filename was mapped to its Hanyu Pinyin reading using CC-CEDICT.
+
+#### 2. Filtering
+
+Starting from 8,569 hanzi recordings in `96k/hsk`, the following were
+excluded:
+
+| Excluded category | Count |
+| --- | --- |
+| Single-character words (covered by syllable audio instead) | 1,400 |
+| Hanzi with no CC-CEDICT match | 7 |
+| Grammar-pattern / reduplication example clips (e.g. `一_也_.mp3`, `一会儿_一会儿_.mp3` — not standalone dictionary words) | 27 |
+| **Remaining (2+ syllable, CC-CEDICT-matched) words** | **6,726** |
+
+#### 3. Pinyin ambiguity resolution
+
+70 of the 6,726 words have a hanzi with **more than one possible pinyin
+reading** in CC-CEDICT (e.g. 上头 could be `shang4 tou2` or `shang4 tou5`,
+with different meanings). Each was resolved by listening to the recording —
+see [Pinyin disambiguation](#pinyin-disambiguation) below for the full list
+of candidates and what was chosen.
+
+A separate, smaller effect: 98 pairs of genuinely different words share
+identical pinyin (e.g. 工夫/功夫, both `gong1 fu5`) — only one audio file can
+occupy that filename, so one word's recording is used and the other's is
+dropped. This is a homophone collision, not a pinyin-ambiguity call, and
+isn't part of the table below.
+
+#### 4. Format conversion
+
+Same settings as the syllable set: re-encoded to Opus and AAC, both at
+**48 kbps, mono, 24 kHz**.
+
 ### Size comparison
 
-Per-voice totals (1467 files each):
+| Set | Size |
+| --- | --- |
+| Original (MP3, 96k tier) | 107.8 MiB |
+| **Opus 48k** | **51.5 MiB** |
+| **AAC 48k** | **59.9 MiB** |
 
-| Set | Voice 1 (female) | Voice 2 (male) | Combined |
-| --- | --- | --- | --- |
-| Original (MP3/WAV) | 32.0 MiB | 33.2 MiB | 65.2 MiB |
-| **Opus 48k** | 8.6 MiB | 8.4 MiB | **17.0 MiB** |
-| **AAC 48k** | 10.2 MiB | 9.8 MiB | **20.0 MiB** |
+### Pinyin disambiguation
+
+For the 70 words where a hanzi has multiple valid CC-CEDICT pinyin readings,
+here is what the candidates were and which reading was chosen for the audio
+filename (marked **✓**).
+
+> **A note on this table:** "I
+> went through each of these by listening to the recording and matching it
+> against the candidate readings as best as I could. But, since I'm
+> not a native speaker, there are certainly mistakes in here. Where none of 
+> the candidates were an HSK-level word, I gave priority to the more common 
+> reading between the options.
+> Distinguishing neutral tone (5) from tones 2/4 by ear was often hard, 
+> so those calls are the ones most likely to be wrong."
+
+<details>
+<summary>70 disambiguated words (click to expand)</summary>
+
+| Word | Candidate readings | Chosen |
+| --- | --- | --- |
+| 一哄而散 | `yi1 hong1 er2 san4` **✓** — to disperse in confusion (idiom)<br>`yi1 hong4 er2 san4` — see 一哄而散[yi1 hong1 er2 san4] | `yi1 hong1 er2 san4` |
+| 上头 | `shang4 tou2` — (of alcohol, love etc) to go to one's head; (of an idea, a song etc) to get into one's head; to capture one's…<br>`shang4 tou5` **✓** — the authorities; those in charge; the higher-ups; the top; the upper part; (its) surface | `shang4 tou5` |
+| 不是 | `bu4 shi4` **✓** — is not; no<br>`bu4 shi5` — fault; blame | `bu4 shi4` |
+| 东西 | `dong1 xi1` — east and west<br>`dong1 xi5` **✓** — CL:個\|个[ge4],件[jian4]; person | `dong1 xi5` |
+| 买卖 | `mai3 mai4` **✓** — to buy and sell<br>`mai3 mai5` — purchase and sale; transaction; shop; store | `mai3 mai4` |
+| 人家 | `ren2 jia1` **✓** — CL:戶\|户[hu4],家[jia1]; dwelling<br>`ren2 jia5` — I, me (referring to oneself as "one" or "people"); he, she or they | `ren2 jia1` |
+| 便宜 | `bian4 yi2` — convenient<br>`pian2 yi5` **✓** — a petty advantage; cheap; inexpensive | `pian2 yi5` |
+| 公道 | `gong1 dao4` **✓** — fairness; justice<br>`gong1 dao5` — equitable; fair | `gong1 dao4` |
+| 出息 | `chu1 xi1` — to exhale (Buddhism); to yield interest, profit etc<br>`chu1 xi5` **✓** — future prospects; profit | `chu1 xi5` |
+| 出来 | `chu1 lai2` **✓** — to appear; to arise<br>`chu5 lai5` — (after a verb, indicates coming out, completion of an action, or ability to discern or detect) | `chu1 lai2` |
+| 分子 | `fen1 zi3` **✓** — (chemistry) molecule; (math.) numerator of a fraction<br>`fen4 zi3` — member of a class or group; people of a certain type; variant of 分子[fen4 zi3]<br>`fen4 zi5` — Taiwan variant of 份子[fen4 zi5] | `fen1 zi3` |
+| 分量 | `fen1 liang4` — (vector) component<br>`fen4 liang4` **✓** — (food) portion size<br>`fen4 liang5` — (fig.) weight (importance, prestige, authority etc); (of written material) density; quantity; weight; measure | `fen4 liang4` |
+| 同行 | `tong2 hang2` **✓** — of the same trade, occupation or industry; person of the same profession<br>`tong2 xing2` — to journey together | `tong2 hang2` |
+| 告诉 | `gao4 su4` — to press charges; to file a complaint<br>`gao4 su5` **✓** — to tell; to inform; to let know | `gao4 su5` |
+| 土地 | `tu3 di4` **✓** — CL:片[pian4],塊\|块[kuai4]; land<br>`tu3 di5` — genius loci; local god | `tu3 di4` |
+| 地方 | `di4 fang1` — local; region<br>`di4 fang5` **✓** — CL:處\|处[chu4]; aspect; part | `di4 fang5` |
+| 地道 | `di4 dao4` **✓** — causeway; tunnel<br>`di4 dao5` — authentic; genuine | `di4 dao4` |
+| 多少 | `duo1 shao3` — number; amount; somewhat<br>`duo1 shao5` **✓** — (phone number, student ID etc) what number?; how much?; how many? | `duo1 shao5` |
+| 大夫 | `da4 fu1` — senior official (in imperial China)<br>`dai4 fu5` **✓** — doctor; physician | `dai4 fu5` |
+| 大意 | `da4 yi4` **✓** — general idea; main idea<br>`da4 yi5` — careless | `da4 yi4` |
+| 大方 | `da4 fang1` — a type of green tea; expert<br>`da4 fang5` **✓** — easy-mannered; generous | `da4 fang5` |
+| 大都 | `da4 dou1` **✓** — also pr. [da4 du1]; for the most part<br>`da4 du1` — Dadu, capital of China during the Yuan Dynasty (1280-1368), modern day Beijing; for the most part | `da4 dou1` |
+| 女人 | `nv3 ren2` **✓** — woman<br>`nv3 ren5` — wife | `nv3 ren2` |
+| 好吃 | `hao3 chi1` **✓** — tasty; delicious<br>`hao4 chi1` — to be fond of eating; to be gluttonous | `hao3 chi1` |
+| 好处 | `hao3 chu3` — easy to get along with<br>`hao3 chu5` **✓** — also pr. [hao3chu4]; benefit; advantage; merit | `hao3 chu5` |
+| 妻子 | `qi1 zi3` — wife and children<br>`qi1 zi5` **✓** — wife | `qi1 zi5` |
+| 媳妇 | `xi2 fu4` — daughter-in-law; wife of a younger brother or relative of the younger generation<br>`xi2 fu5` **✓** — (dialect) wife; (dialect) young married woman | `xi2 fu5` |
+| 孙子 | `sun1 zi3` — Sun Tzu, also known as Sun Wu 孫武\|孙武[Sun1 Wu3] (c. 500 BC, dates of birth and death uncertain), general…<br>`sun1 zi5` **✓** — grandson; son's son | `sun1 zi5` |
+| 对头 | `dui4 tou2` **✓** — correct; normal<br>`dui4 tou5` — (longstanding) opponent; adversary | `dui4 tou2` |
+| 小子 | `xiao3 zi3` — (literary) youngster; (old) I, me (used in speaking to one's elders)<br>`xiao3 zi5` **✓** — (coll.) boy; (derog.) joker | `xiao3 zi5` |
+| 尽快 | `jin3 kuai4` **✓** — as quickly as possible; as soon as possible<br>`jin4 kuai4` — see 儘快\|尽快[jin3 kuai4] | `jin3 kuai4` |
+| 尽量 | `jin3 liang4` **✓** — as much as possible; to the greatest extent<br>`jin4 liang4` — as much as possible; to the greatest extent | `jin3 liang4` |
+| 工夫 | `gong1 fu1` — (old) laborer<br>`gong1 fu5` **✓** — effort; labor | `gong1 fu5` |
+| 当天 | `dang1 tian1` **✓** — on that day<br>`dang4 tian1` — the same day | `dang1 tian1` |
+| 当年 | `dang1 nian2` **✓** — in those days; back then; in those years; to be in the prime of life<br>`dang4 nian2` — that very same year | `dang1 nian2` |
+| 当时 | `dang1 shi2` **✓** — then; at that time<br>`dang4 shi2` — immediately; right then | `dang1 shi2` |
+| 得了 | `de2 le5` — all right!; that's enough!<br>`de2 liao3` **✓** — (emphatically, in rhetorical questions) possible | `de2 liao3` |
+| 得罪 | `de2 zui4` **✓** — excuse me! (formal); see also 得罪[de2 zui5]<br>`de2 zui5` — a faux pas; see also 得罪[de2 zui4] | `de2 zui4` |
+| 恶心 | `e3 xin1` **✓** — disgust; nausea<br>`e4 xin1` — bad habit; vice | `e3 xin1` |
+| 把手 | `ba3 shou3` — to shake hands<br>`ba3 shou5` **✓** — grip; handle | `ba3 shou5` |
+| 播种 | `bo1 zhong3` — to sow seeds<br>`bo1 zhong4` **✓** — to grow (maize etc) from seed; to plant (maize etc) by sowing seed | `bo1 zhong4` |
+| 故事 | `gu4 shi4` — old practice<br>`gu4 shi5` **✓** — narrative; story; tale | `gu4 shi5` |
+| 教会 | `jiao1 hui4` — to show; to teach<br>`jiao4 hui4` **✓** — Christian church | `jiao4 hui4` |
+| 教学 | `jiao1 xue2` **✓** — to teach (as a professor)<br>`jiao4 xue2` — CL:次[ci4]; teaching; instruction | `jiao1 xue2` |
+| 本事 | `ben3 shi4` — original story; source material<br>`ben3 shi5` **✓** — ability; skill | `ben3 shi5` |
+| 正当 | `zheng4 dang1` — just (when needed); timely<br>`zheng4 dang4` **✓** — fair; honest | `zheng4 dang4` |
+| 温和 | `wen1 he2` **✓** — gentle; mild<br>`wen1 huo5` — lukewarm | `wen1 he2` |
+| 澄清 | `cheng2 qing1` **✓** — clear (of liquid); limpid<br>`deng4 qing1` — precipitate (chemistry); to become clear (by precipitation of impurities) | `cheng2 qing1` |
+| 照应 | `zhao4 ying4` **✓** — to correlate with; to correspond to<br>`zhao4 ying5` — to attend to; to look after | `zhao4 ying4` |
+| 狮子 | `shi1 zi3` — Leo (star sign); Shihtzu township in Pingtung County 屏東縣\|屏东县[Ping2 dong1 Xian4], Taiwan<br>`shi1 zi5` **✓** — CL:隻\|只[zhi1],頭\|头[tou2]; lion | `shi1 zi5` |
+| 琢磨 | `zhuo2 mo2` — to carve and polish (jade); to polish and refine a literary work<br>`zuo2 mo5` **✓** — Taiwan pr. [zhuo2 mo2]; to mull over | `zuo2 mo5` |
+| 生意 | `sheng1 yi4` — life force; vitality<br>`sheng1 yi5` **✓** — CL:筆\|笔[bi3]; business | `sheng1 yi5` |
+| 空心 | `kong1 xin1` **✓** — (of a basketball) to swish through (not touching the hoop); (of vegetables) to become hollow or spongy inside<br>`kong4 xin1` — on an empty stomach | `kong1 xin1` |
+| 笼子 | `long2 zi5` **✓** — cage; basket; container<br>`long3 zi5` — large box; trunk; chest | `long2 zi5` |
+| 管子 | `guan3 zi3` — Guanzi or Guan Zhong 管仲 (-645 BC), famous politician of Qi 齊國\|齐国 of Spring and Autumn period; Guanzi…<br>`guan3 zi5` **✓** — CL:根[gen1]; drinking straw | `guan3 zi5` |
+| 精神 | `jing1 shen2` — CL:個\|个[ge4]; consciousness<br>`jing1 shen5` **✓** — good-looking; spirited | `jing1 shen5` |
+| 结实 | `jie1 shi2` — to bear fruit<br>`jie1 shi5` **✓** — buff (physique); durable | `jie1 shi5` |
+| 结果 | `jie1 guo3` **✓** — to bear fruit<br>`jie2 guo3` — in the end; as a result; outcome; result; consequence | `jie1 guo3` |
+| 脊梁 | `ji3 liang2` **✓** — Taiwan pr. [ji3 liang5]; backbone<br>`ji3 liang5` — (coll.) back (of a human or other vertebrate) | `ji3 liang2` |
+| 裁缝 | `cai2 feng2` — to make an item of clothing; to tailor<br>`cai2 feng5` **✓** — dressmaker; tailor | `cai2 feng5` |
+| 言语 | `yan2 yu3` **✓** — (spoken) language; speech<br>`yan2 yu5` — to speak; to tell | `yan2 yu3` |
+| 说法 | `shuo1 fa3` — to expound Buddhist teachings<br>`shuo1 fa5` **✓** — formulation; hypothesis | `shuo1 fa5` |
+| 起来 | `qi3 lai5` **✓** — also pr. [qi3lai2]; to stand up; to get up<br>`qi5 lai5` — (after a perception verb, e.g. 看[kan4]) expressing preliminary judgment; (after a verb) indicating the… | `qi3 lai5` |
+| 跟前 | `gen1 qian2` **✓** — (in) front; (in) sb's presence<br>`gen1 qian5` — (of children, parents etc) at one's side; living with one | `gen1 qian2` |
+| 转动 | `zhuan3 dong4` — to swivel; to turn sth around<br>`zhuan4 dong4` **✓** — to gyrate; to move in a circle | `zhuan4 dong4` |
+| 转向 | `zhuan3 xiang4` — fig. to change one's stance; to change direction<br>`zhuan4 xiang4` **✓** — to get lost; to lose one's way | `zhuan4 xiang4` |
+| 过去 | `guo4 qu4` **✓** — (in the) past; former; previous; to go over; to pass by<br>`guo4 qu5` — (verb suffix) | `guo4 qu4` |
+| 过来 | `guo4 lai2` **✓** — to be able to take care of; to come over<br>`guo4 lai5` — see 過來\|过来[guo4 lai2] | `guo4 lai2` |
+| 重点 | `chong2 dian3` — to re-evaluate; to recount (e.g. results of election)<br>`zhong4 dian3` **✓** — important point; main point; focus; key (project etc) | `zhong4 dian3` |
+| 高中 | `gao1 zhong1` **✓** — senior high school (abbr. for 高級中學\|高级中学[gao1 ji2 zhong1 xue2])<br>`gao1 zhong4` — to pass brilliantly (used in congratulatory fashion) | `gao1 zhong1` |
+
+</details>
 
 ## Pinyin ⇄ Bopomofo reference
 
@@ -61,6 +244,9 @@ Mapping of each audio filename in pinyin to its bopomofo,
 reproduced from the source notes.
 
 Notes from the source: `v` represents `ü`, and `eh` represents `ê`.
+
+<details>
+<summary> Click to view table</summary>
 
 | bopomofo | 漢拼 (Hanyu Pinyin) |
 | --- | --- |
@@ -1531,3 +1717,5 @@ Notes from the source: `v` represents `ü`, and `eh` represents `ê`.
 | ㄗㄨㄛˇ | zuo3 |
 | ㄗㄨㄛˋ | zuo4 |
 | ˙ㄗㄨㄛ | zuo5 |
+
+</details>

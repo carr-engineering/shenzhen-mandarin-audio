@@ -1,0 +1,39 @@
+name: Build release zips
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Zip each folder
+        run: |
+          mkdir -p dist
+          zip -r dist/syllables-voice1-opus-48k.zip syllables_voice1_opus_48k
+          zip -r dist/syllables-voice1-aac-48k.zip syllables_voice1_aac_48k
+          zip -r dist/syllables-voice2-opus-48k.zip syllables_voice2_opus_48k
+          zip -r dist/syllables-voice2-aac-48k.zip syllables_voice2_aac_48k
+          zip -r dist/words-opus-48k.zip words_opus_48k
+          zip -r dist/words-aac-48k.zip words_aac_48k
+
+      - name: Compute version tag
+        id: version
+        run: echo "tag=$(date -u +'%y.%-m.%-d')-${{ github.run_number }}" >> "$GITHUB_OUTPUT"
+
+      - name: Create release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ steps.version.outputs.tag }}
+          name: ${{ steps.version.outputs.tag }}
+          make_latest: true
+          files: dist/*.zip
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
