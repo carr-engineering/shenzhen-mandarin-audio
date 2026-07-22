@@ -22,21 +22,21 @@
 
 | | Tone 1 | Tone 2 | Tone 3 | Tone 4 | Tone 5 (neutral) |
 | --- | --- | --- | --- | --- | --- |
-| **ma** | mā<br><audio controls src="syllables_voice1_aac_48k/ma1.m4a"></audio> | má<br><audio controls src="syllables_voice1_aac_48k/ma2.m4a"></audio> | mǎ<br><audio controls src="syllables_voice1_aac_48k/ma3.m4a"></audio> | mà<br><audio controls src="syllables_voice1_aac_48k/ma4.m4a"></audio> | ma<br><audio controls src="syllables_voice1_aac_48k/ma5.m4a"></audio> |
-| **ba** | bā<br><audio controls src="syllables_voice1_aac_48k/ba1.m4a"></audio> | bá<br><audio controls src="syllables_voice1_aac_48k/ba2.m4a"></audio> | bǎ<br><audio controls src="syllables_voice1_aac_48k/ba3.m4a"></audio> | bà<br><audio controls src="syllables_voice1_aac_48k/ba4.m4a"></audio> | ba<br><audio controls src="syllables_voice1_aac_48k/ba5.m4a"></audio> |
-| **shi** | shī<br><audio controls src="syllables_voice1_aac_48k/shi1.m4a"></audio> | shí<br><audio controls src="syllables_voice1_aac_48k/shi2.m4a"></audio> | shǐ<br><audio controls src="syllables_voice1_aac_48k/shi3.m4a"></audio> | shì<br><audio controls src="syllables_voice1_aac_48k/shi4.m4a"></audio> | shi<br><audio controls src="syllables_voice1_aac_48k/shi5.m4a"></audio> |
-| **li** | lī<br><audio controls src="syllables_voice1_aac_48k/li1.m4a"></audio> | lí<br><audio controls src="syllables_voice1_aac_48k/li2.m4a"></audio> | lǐ<br><audio controls src="syllables_voice1_aac_48k/li3.m4a"></audio> | lì<br><audio controls src="syllables_voice1_aac_48k/li4.m4a"></audio> | li<br><audio controls src="syllables_voice1_aac_48k/li5.m4a"></audio> |
-| **zi** | zī<br><audio controls src="syllables_voice1_aac_48k/zi1.m4a"></audio> | zí<br><audio controls src="syllables_voice1_aac_48k/zi2.m4a"></audio> | zǐ<br><audio controls src="syllables_voice1_aac_48k/zi3.m4a"></audio> | zì<br><audio controls src="syllables_voice1_aac_48k/zi4.m4a"></audio> | zi<br><audio controls src="syllables_voice1_aac_48k/zi5.m4a"></audio> |
+| **ma** | mā<br>[▶](https://cdn.jsdelivr.net/gh/Punpuf/shenzhen-mandarin-audio@main/syllables_voice1_aac_48k/ma1.m4a) | má<br>[▶](https://cdn.jsdelivr.net/gh/Punpuf/shenzhen-mandarin-audio@main/syllables_voice1_aac_48k/ma2.m4a) | mǎ<br>[▶](https://cdn.jsdelivr.net/gh/Punpuf/shenzhen-mandarin-audio@main/syllables_voice1_aac_48k/ma3.m4a) | mà<br>[▶](https://cdn.jsdelivr.net/gh/Punpuf/shenzhen-mandarin-audio@main/syllables_voice1_aac_48k/ma4.m4a) | ma<br>[▶](https://cdn.jsdelivr.net/gh/Punpuf/shenzhen-mandarin-audio@main/syllables_voice1_aac_48k/ma5.m4a) |
+| **ba** | bā<br>[▶](https://cdn.jsdelivr.net/gh/Punpuf/shenzhen-mandarin-audio@main/syllables_voice1_aac_48k/ba1.m4a) | bá<br>[▶](https://cdn.jsdelivr.net/gh/Punpuf/shenzhen-mandarin-audio@main/syllables_voice1_aac_48k/ba2.m4a) | bǎ<br>[▶](https://cdn.jsdelivr.net/gh/Punpuf/shenzhen-mandarin-audio@main/syllables_voice1_aac_48k/ba3.m4a) | bà<br>[▶](https://cdn.jsdelivr.net/gh/Punpuf/shenzhen-mandarin-audio@main/syllables_voice1_aac_48k/ba4.m4a) | ba<br>[▶](https://cdn.jsdelivr.net/gh/Punpuf/shenzhen-mandarin-audio@main/syllables_voice1_aac_48k/ba5.m4a) |
+| **shi** | shī<br>[▶](https://cdn.jsdelivr.net/gh/Punpuf/shenzhen-mandarin-audio@main/syllables_voice1_aac_48k/shi1.m4a) | shí<br>[▶](https://cdn.jsdelivr.net/gh/Punpuf/shenzhen-mandarin-audio@main/syllables_voice1_aac_48k/shi2.m4a) | shǐ<br>[▶](https://cdn.jsdelivr.net/gh/Punpuf/shenzhen-mandarin-audio@main/syllables_voice1_aac_48k/shi3.m4a) | shì<br>[▶](https://cdn.jsdelivr.net/gh/Punpuf/shenzhen-mandarin-audio@main/syllables_voice1_aac_48k/shi4.m4a) | shi<br>[▶](https://cdn.jsdelivr.net/gh/Punpuf/shenzhen-mandarin-audio@main/syllables_voice1_aac_48k/shi5.m4a) |
+| **li** | lī<br>[▶](https://cdn.jsdelivr.net/gh/Punpuf/shenzhen-mandarin-audio@main/syllables_voice1_aac_48k/li1.m4a) | lí<br>[▶](https://cdn.jsdelivr.net/gh/Punpuf/shenzhen-mandarin-audio@main/syllables_voice1_aac_48k/li2.m4a) | lǐ<br>[▶](https://cdn.jsdelivr.net/gh/Punpuf/shenzhen-mandarin-audio@main/syllables_voice1_aac_48k/li3.m4a) | lì<br>[▶](https://cdn.jsdelivr.net/gh/Punpuf/shenzhen-mandarin-audio@main/syllables_voice1_aac_48k/li4.m4a) | li<br>[▶](https://cdn.jsdelivr.net/gh/Punpuf/shenzhen-mandarin-audio@main/syllables_voice1_aac_48k/li5.m4a) |
+| **zi** | zī<br>[▶](https://cdn.jsdelivr.net/gh/Punpuf/shenzhen-mandarin-audio@main/syllables_voice1_aac_48k/zi1.m4a) | zí<br>[▶](https://cdn.jsdelivr.net/gh/Punpuf/shenzhen-mandarin-audio@main/syllables_voice1_aac_48k/zi2.m4a) | zǐ<br>[▶](https://cdn.jsdelivr.net/gh/Punpuf/shenzhen-mandarin-audio@main/syllables_voice1_aac_48k/zi3.m4a) | zì<br>[▶](https://cdn.jsdelivr.net/gh/Punpuf/shenzhen-mandarin-audio@main/syllables_voice1_aac_48k/zi4.m4a) | zi<br>[▶](https://cdn.jsdelivr.net/gh/Punpuf/shenzhen-mandarin-audio@main/syllables_voice1_aac_48k/zi5.m4a) |
 
 ### Words
 
 | Word | Pinyin | Meaning | Audio |
 | --- | --- | --- | --- |
-| 朋友 | péng you | friend | <audio controls src="words_aac_48k/peng2_you5.m4a"></audio> |
-| 谢谢 | xiè xie | thank you | <audio controls src="words_aac_48k/xie4_xie5.m4a"></audio> |
-| 高兴 | gāo xìng | happy | <audio controls src="words_aac_48k/gao1_xing4.m4a"></audio> |
-| 半途而废 | bàn tú ér fèi | to give up halfway | <audio controls src="words_aac_48k/ban4_tu2_er2_fei4.m4a"></audio> |
-| 不知不觉 | bù zhī bù jué | unconsciously, without realizing | <audio controls src="words_aac_48k/bu4_zhi1_bu4_jue2.m4a"></audio> |
+| 朋友 | péng you | friend | [▶ play](https://cdn.jsdelivr.net/gh/Punpuf/shenzhen-mandarin-audio@main/words_aac_48k/peng2_you5.m4a) |
+| 谢谢 | xiè xie | thank you | [▶ play](https://cdn.jsdelivr.net/gh/Punpuf/shenzhen-mandarin-audio@main/words_aac_48k/xie4_xie5.m4a) |
+| 高兴 | gāo xìng | happy | [▶ play](https://cdn.jsdelivr.net/gh/Punpuf/shenzhen-mandarin-audio@main/words_aac_48k/gao1_xing4.m4a) |
+| 半途而废 | bàn tú ér fèi | to give up halfway | [▶ play](https://cdn.jsdelivr.net/gh/Punpuf/shenzhen-mandarin-audio@main/words_aac_48k/ban4_tu2_er2_fei4.m4a) |
+| 画蛇添足 | huà shé tiān zú | lit. to draw legs on a snake; fig. to ruin something by adding superfluous detail | [▶ play](https://cdn.jsdelivr.net/gh/Punpuf/shenzhen-mandarin-audio@main/words_aac_48k/hua4_she2_tian1_zu2.m4a) |
 
 ## Syllable pronunciation
 
@@ -73,8 +73,8 @@ tone-1 file now carries an explicit **`1`**: `F_ai.mp3  ->  ai1.opus / ai1.m4a`
 
 #### 3. `ch5` → `q5` correction
 
-The voice-1 (female) set originally contained a syllable `ch5` where the
-voice-2 (male) set had `q5`. Since the attached bopomofo list contains a
+The voice-1 set originally contained a syllable `ch5` where the
+voice-2 set had `q5`. Since the attached bopomofo list contains a
 listing for `q5` and not for `ch5`, the voice-1 file was corrected to `q5`.
 
 ## Word pronunciation

@@ -3,6 +3,13 @@ name: Build release zips
 on:
   push:
     branches: [main]
+    paths:
+      - "syllables_voice1_opus_48k/**"
+      - "syllables_voice1_aac_48k/**"
+      - "syllables_voice2_opus_48k/**"
+      - "syllables_voice2_aac_48k/**"
+      - "words_opus_48k/**"
+      - "words_aac_48k/**"
   workflow_dispatch:
 
 permissions:
