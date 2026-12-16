@@ -1,44 +1,72 @@
-<h1 align="center">Shenzhen Mandarin Audio</h1>
-<p align="center"><b>A curated Mandarin pronunciation audio dataset. Every syllable/tone combination, plus 6,700+ multi-syllable words.</b></p>
+<h1 align="center">Shenzhen Chinese Audio</h1>
+<p align="center"><b>Mandarin and Cantonese pronunciation audio: two Mandarin syllable voices, 6,700+ Mandarin words, and 5,358 Cantonese syllable recordings.</b></p>
 
 <div align="center">
 
-| | Opus 48k | AAC 48k |
-| --- | --- | --- |
-| Syllables — voice 1 | [![Download](https://img.shields.io/badge/⬇-download-2ea44f?style=for-the-badge)](https://github.com/Punpuf/shenzhen-mandarin-audio/releases/latest/download/syllables-voice1-opus-48k.zip) | [![Download](https://img.shields.io/badge/⬇-download-2ea44f?style=for-the-badge)](https://github.com/Punpuf/shenzhen-mandarin-audio/releases/latest/download/syllables-voice1-aac-48k.zip) |
-| Syllables — voice 2 | [![Download](https://img.shields.io/badge/⬇-download-2ea44f?style=for-the-badge)](https://github.com/Punpuf/shenzhen-mandarin-audio/releases/latest/download/syllables-voice2-opus-48k.zip) | [![Download](https://img.shields.io/badge/⬇-download-2ea44f?style=for-the-badge)](https://github.com/Punpuf/shenzhen-mandarin-audio/releases/latest/download/syllables-voice2-aac-48k.zip) |
-| Words (2+ syllables) | [![Download](https://img.shields.io/badge/⬇-download-2ea44f?style=for-the-badge)](https://github.com/Punpuf/shenzhen-mandarin-audio/releases/latest/download/words-opus-48k.zip) | [![Download](https://img.shields.io/badge/⬇-download-2ea44f?style=for-the-badge)](https://github.com/Punpuf/shenzhen-mandarin-audio/releases/latest/download/words-aac-48k.zip) |
+| | Opus (bitrate shown per set) | AAC 48k | Opus 24k, silence trimmed |
+| --- | --- | --- | --- |
+| Mandarin syllables — voice 1 | [![Download](https://img.shields.io/badge/⬇-download-2ea44f?style=for-the-badge)](https://github.com/carr-engineering/shenzhen-mandarin-audio/releases/latest/download/mandarin-syllables-voice1-opus-48k.zip) | [![Download](https://img.shields.io/badge/⬇-download-2ea44f?style=for-the-badge)](https://github.com/carr-engineering/shenzhen-mandarin-audio/releases/latest/download/mandarin-syllables-voice1-aac-48k.zip) | [![Download](https://img.shields.io/badge/⬇-download-2ea44f?style=for-the-badge)](https://github.com/carr-engineering/shenzhen-mandarin-audio/releases/latest/download/mandarin-syllables-voice1-opus-24k.zip) |
+| Mandarin syllables — voice 2 | [![Download](https://img.shields.io/badge/⬇-download-2ea44f?style=for-the-badge)](https://github.com/carr-engineering/shenzhen-mandarin-audio/releases/latest/download/mandarin-syllables-voice2-opus-48k.zip) | [![Download](https://img.shields.io/badge/⬇-download-2ea44f?style=for-the-badge)](https://github.com/carr-engineering/shenzhen-mandarin-audio/releases/latest/download/mandarin-syllables-voice2-aac-48k.zip) | [![Download](https://img.shields.io/badge/⬇-download-2ea44f?style=for-the-badge)](https://github.com/carr-engineering/shenzhen-mandarin-audio/releases/latest/download/mandarin-syllables-voice2-opus-24k.zip) |
+| Mandarin words (2+ syllables) | [![Download](https://img.shields.io/badge/⬇-download-2ea44f?style=for-the-badge)](https://github.com/carr-engineering/shenzhen-mandarin-audio/releases/latest/download/mandarin-words-opus-48k.zip) | [![Download](https://img.shields.io/badge/⬇-download-2ea44f?style=for-the-badge)](https://github.com/carr-engineering/shenzhen-mandarin-audio/releases/latest/download/mandarin-words-aac-48k.zip) | [![Download](https://img.shields.io/badge/⬇-download-2ea44f?style=for-the-badge)](https://github.com/carr-engineering/shenzhen-mandarin-audio/releases/latest/download/mandarin-words-opus-24k.zip) |
+| Cantonese syllables — voice 1 | [![Download](https://img.shields.io/badge/⬇-download-2ea44f?style=for-the-badge)](https://github.com/carr-engineering/shenzhen-mandarin-audio/releases/latest/download/cantonese-syllables-voice1-opus-24k.zip) | [![Download](https://img.shields.io/badge/⬇-download-2ea44f?style=for-the-badge)](https://github.com/carr-engineering/shenzhen-mandarin-audio/releases/latest/download/cantonese-syllables-voice1-aac-48k.zip) | (already 24 kbps) |
 
-<sub>Rebuilt automatically on every commit to <code>main</code> · <a href="https://github.com/Punpuf/shenzhen-mandarin-audio/releases">all releases</a> · <a href="https://github.com/Punpuf/shenzhen-mandarin-audio">source</a></sub>
+<sub>Rebuilt automatically when dataset or release-workflow files change on <code>main</code> · <a href="https://github.com/carr-engineering/shenzhen-mandarin-audio/releases">all releases</a> · <a href="https://github.com/carr-engineering/shenzhen-mandarin-audio">source</a></sub>
 
 </div>
 
-<p align="center">Audio sourced from <a href="https://data.gov.tw/dataset/5961">data.gov.tw</a> and <a href="https://github.com/hugolpz/audio-cmn">hugolpz/audio-cmn</a>. Pre-converted to compact, mobile-friendly formats.</p>
-<p align="center">Not affiliated with either project. See the licensing notes in each section below.</p>
+<p align="center">Audio sourced from <a href="https://data.gov.tw/dataset/5961">data.gov.tw</a>, <a href="https://github.com/hugolpz/audio-cmn">hugolpz/audio-cmn</a>, and <a href="https://github.com/jyutnet/jyutnet-cantonese-syllables">粵音資料集叢 (Jyut.net)</a>. Available in compact, mobile-friendly formats.</p>
+<p align="center">Not affiliated with the source projects. See the licensing notes in each section below.</p>
+
+## Compact sets
+
+`mandarin_syllables_voice1_opus_24k`, `mandarin_syllables_voice2_opus_24k` and
+`mandarin_words_opus_24k` are derived from the 48 kbps Opus sets by
+[`scripts/encode_compact.py`](scripts/encode_compact.py): libopus at 24 kbps in speech (`voip`)
+mode, with leading and trailing silence trimmed (50 ms kept before the first and 100 ms after the
+last sound above -50 dBFS). They are about half the size of the 48 kbps sets and meant for apps
+that install the audio:
+
+| Set | Opus 48k | Opus 24k, silence trimmed |
+| --- | --- | --- |
+| Mandarin syllables — voice 1 | 8.6 MiB | 4.5 MiB |
+| Mandarin syllables — voice 2 | 8.4 MiB | 4.2 MiB |
+| Mandarin words | 51.5 MiB | 24.2 MiB |
+
+They are a second lossy generation of the 48 kbps files (the original MP3/WAV sources are not
+kept here), so prefer the 48 kbps sets where size does not matter. Rerun the script after a 48 kbps
+file changes; it re-encodes only what is missing or older than its source.
+
+## File organization and migration
+
+Audio folders are flat: use a numbered pronunciation directly as the filename.
+Mandarin uses Hanyu Pinyin (`ma1.opus`); Cantonese uses Jyutping (`gaa3.opus`).
+Multi-syllable Mandarin word filenames join syllables with underscores
+(`peng2_you5.m4a`). No lookup manifest is required.
+
 
 ## Quick listen
 
-### Syllables
+### Mandarin syllables
 
 | | Tone 1 | Tone 2 | Tone 3 | Tone 4 | Tone 5 (neutral) |
 | --- | --- | --- | --- | --- | --- |
-| **ma** | mā<br>[▶](https://cdn.jsdelivr.net/gh/Punpuf/shenzhen-mandarin-audio@main/syllables_voice1_aac_48k/ma1.m4a) | má<br>[▶](https://cdn.jsdelivr.net/gh/Punpuf/shenzhen-mandarin-audio@main/syllables_voice1_aac_48k/ma2.m4a) | mǎ<br>[▶](https://cdn.jsdelivr.net/gh/Punpuf/shenzhen-mandarin-audio@main/syllables_voice1_aac_48k/ma3.m4a) | mà<br>[▶](https://cdn.jsdelivr.net/gh/Punpuf/shenzhen-mandarin-audio@main/syllables_voice1_aac_48k/ma4.m4a) | ma<br>[▶](https://cdn.jsdelivr.net/gh/Punpuf/shenzhen-mandarin-audio@main/syllables_voice1_aac_48k/ma5.m4a) |
-| **ba** | bā<br>[▶](https://cdn.jsdelivr.net/gh/Punpuf/shenzhen-mandarin-audio@main/syllables_voice1_aac_48k/ba1.m4a) | bá<br>[▶](https://cdn.jsdelivr.net/gh/Punpuf/shenzhen-mandarin-audio@main/syllables_voice1_aac_48k/ba2.m4a) | bǎ<br>[▶](https://cdn.jsdelivr.net/gh/Punpuf/shenzhen-mandarin-audio@main/syllables_voice1_aac_48k/ba3.m4a) | bà<br>[▶](https://cdn.jsdelivr.net/gh/Punpuf/shenzhen-mandarin-audio@main/syllables_voice1_aac_48k/ba4.m4a) | ba<br>[▶](https://cdn.jsdelivr.net/gh/Punpuf/shenzhen-mandarin-audio@main/syllables_voice1_aac_48k/ba5.m4a) |
-| **shi** | shī<br>[▶](https://cdn.jsdelivr.net/gh/Punpuf/shenzhen-mandarin-audio@main/syllables_voice1_aac_48k/shi1.m4a) | shí<br>[▶](https://cdn.jsdelivr.net/gh/Punpuf/shenzhen-mandarin-audio@main/syllables_voice1_aac_48k/shi2.m4a) | shǐ<br>[▶](https://cdn.jsdelivr.net/gh/Punpuf/shenzhen-mandarin-audio@main/syllables_voice1_aac_48k/shi3.m4a) | shì<br>[▶](https://cdn.jsdelivr.net/gh/Punpuf/shenzhen-mandarin-audio@main/syllables_voice1_aac_48k/shi4.m4a) | shi<br>[▶](https://cdn.jsdelivr.net/gh/Punpuf/shenzhen-mandarin-audio@main/syllables_voice1_aac_48k/shi5.m4a) |
-| **li** | lī<br>[▶](https://cdn.jsdelivr.net/gh/Punpuf/shenzhen-mandarin-audio@main/syllables_voice1_aac_48k/li1.m4a) | lí<br>[▶](https://cdn.jsdelivr.net/gh/Punpuf/shenzhen-mandarin-audio@main/syllables_voice1_aac_48k/li2.m4a) | lǐ<br>[▶](https://cdn.jsdelivr.net/gh/Punpuf/shenzhen-mandarin-audio@main/syllables_voice1_aac_48k/li3.m4a) | lì<br>[▶](https://cdn.jsdelivr.net/gh/Punpuf/shenzhen-mandarin-audio@main/syllables_voice1_aac_48k/li4.m4a) | li<br>[▶](https://cdn.jsdelivr.net/gh/Punpuf/shenzhen-mandarin-audio@main/syllables_voice1_aac_48k/li5.m4a) |
-| **zi** | zī<br>[▶](https://cdn.jsdelivr.net/gh/Punpuf/shenzhen-mandarin-audio@main/syllables_voice1_aac_48k/zi1.m4a) | zí<br>[▶](https://cdn.jsdelivr.net/gh/Punpuf/shenzhen-mandarin-audio@main/syllables_voice1_aac_48k/zi2.m4a) | zǐ<br>[▶](https://cdn.jsdelivr.net/gh/Punpuf/shenzhen-mandarin-audio@main/syllables_voice1_aac_48k/zi3.m4a) | zì<br>[▶](https://cdn.jsdelivr.net/gh/Punpuf/shenzhen-mandarin-audio@main/syllables_voice1_aac_48k/zi4.m4a) | zi<br>[▶](https://cdn.jsdelivr.net/gh/Punpuf/shenzhen-mandarin-audio@main/syllables_voice1_aac_48k/zi5.m4a) |
+| **ma** | mā<br>[▶](https://cdn.jsdelivr.net/gh/carr-engineering/shenzhen-mandarin-audio@main/mandarin_syllables_voice1_aac_48k/ma1.m4a) | má<br>[▶](https://cdn.jsdelivr.net/gh/carr-engineering/shenzhen-mandarin-audio@main/mandarin_syllables_voice1_aac_48k/ma2.m4a) | mǎ<br>[▶](https://cdn.jsdelivr.net/gh/carr-engineering/shenzhen-mandarin-audio@main/mandarin_syllables_voice1_aac_48k/ma3.m4a) | mà<br>[▶](https://cdn.jsdelivr.net/gh/carr-engineering/shenzhen-mandarin-audio@main/mandarin_syllables_voice1_aac_48k/ma4.m4a) | ma<br>[▶](https://cdn.jsdelivr.net/gh/carr-engineering/shenzhen-mandarin-audio@main/mandarin_syllables_voice1_aac_48k/ma5.m4a) |
+| **ba** | bā<br>[▶](https://cdn.jsdelivr.net/gh/carr-engineering/shenzhen-mandarin-audio@main/mandarin_syllables_voice1_aac_48k/ba1.m4a) | bá<br>[▶](https://cdn.jsdelivr.net/gh/carr-engineering/shenzhen-mandarin-audio@main/mandarin_syllables_voice1_aac_48k/ba2.m4a) | bǎ<br>[▶](https://cdn.jsdelivr.net/gh/carr-engineering/shenzhen-mandarin-audio@main/mandarin_syllables_voice1_aac_48k/ba3.m4a) | bà<br>[▶](https://cdn.jsdelivr.net/gh/carr-engineering/shenzhen-mandarin-audio@main/mandarin_syllables_voice1_aac_48k/ba4.m4a) | ba<br>[▶](https://cdn.jsdelivr.net/gh/carr-engineering/shenzhen-mandarin-audio@main/mandarin_syllables_voice1_aac_48k/ba5.m4a) |
+| **shi** | shī<br>[▶](https://cdn.jsdelivr.net/gh/carr-engineering/shenzhen-mandarin-audio@main/mandarin_syllables_voice1_aac_48k/shi1.m4a) | shí<br>[▶](https://cdn.jsdelivr.net/gh/carr-engineering/shenzhen-mandarin-audio@main/mandarin_syllables_voice1_aac_48k/shi2.m4a) | shǐ<br>[▶](https://cdn.jsdelivr.net/gh/carr-engineering/shenzhen-mandarin-audio@main/mandarin_syllables_voice1_aac_48k/shi3.m4a) | shì<br>[▶](https://cdn.jsdelivr.net/gh/carr-engineering/shenzhen-mandarin-audio@main/mandarin_syllables_voice1_aac_48k/shi4.m4a) | shi<br>[▶](https://cdn.jsdelivr.net/gh/carr-engineering/shenzhen-mandarin-audio@main/mandarin_syllables_voice1_aac_48k/shi5.m4a) |
+| **li** | lī<br>[▶](https://cdn.jsdelivr.net/gh/carr-engineering/shenzhen-mandarin-audio@main/mandarin_syllables_voice1_aac_48k/li1.m4a) | lí<br>[▶](https://cdn.jsdelivr.net/gh/carr-engineering/shenzhen-mandarin-audio@main/mandarin_syllables_voice1_aac_48k/li2.m4a) | lǐ<br>[▶](https://cdn.jsdelivr.net/gh/carr-engineering/shenzhen-mandarin-audio@main/mandarin_syllables_voice1_aac_48k/li3.m4a) | lì<br>[▶](https://cdn.jsdelivr.net/gh/carr-engineering/shenzhen-mandarin-audio@main/mandarin_syllables_voice1_aac_48k/li4.m4a) | li<br>[▶](https://cdn.jsdelivr.net/gh/carr-engineering/shenzhen-mandarin-audio@main/mandarin_syllables_voice1_aac_48k/li5.m4a) |
+| **zi** | zī<br>[▶](https://cdn.jsdelivr.net/gh/carr-engineering/shenzhen-mandarin-audio@main/mandarin_syllables_voice1_aac_48k/zi1.m4a) | zí<br>[▶](https://cdn.jsdelivr.net/gh/carr-engineering/shenzhen-mandarin-audio@main/mandarin_syllables_voice1_aac_48k/zi2.m4a) | zǐ<br>[▶](https://cdn.jsdelivr.net/gh/carr-engineering/shenzhen-mandarin-audio@main/mandarin_syllables_voice1_aac_48k/zi3.m4a) | zì<br>[▶](https://cdn.jsdelivr.net/gh/carr-engineering/shenzhen-mandarin-audio@main/mandarin_syllables_voice1_aac_48k/zi4.m4a) | zi<br>[▶](https://cdn.jsdelivr.net/gh/carr-engineering/shenzhen-mandarin-audio@main/mandarin_syllables_voice1_aac_48k/zi5.m4a) |
 
-### Words
+### Mandarin words
 
 | Word | Pinyin | Meaning | Audio |
 | --- | --- | --- | --- |
-| 朋友 | péng you | friend | [▶ play](https://cdn.jsdelivr.net/gh/Punpuf/shenzhen-mandarin-audio@main/words_aac_48k/peng2_you5.m4a) |
-| 谢谢 | xiè xie | thank you | [▶ play](https://cdn.jsdelivr.net/gh/Punpuf/shenzhen-mandarin-audio@main/words_aac_48k/xie4_xie5.m4a) |
-| 高兴 | gāo xìng | happy | [▶ play](https://cdn.jsdelivr.net/gh/Punpuf/shenzhen-mandarin-audio@main/words_aac_48k/gao1_xing4.m4a) |
-| 半途而废 | bàn tú ér fèi | to give up halfway | [▶ play](https://cdn.jsdelivr.net/gh/Punpuf/shenzhen-mandarin-audio@main/words_aac_48k/ban4_tu2_er2_fei4.m4a) |
-| 画蛇添足 | huà shé tiān zú | lit. to draw legs on a snake; fig. to ruin something by adding superfluous detail | [▶ play](https://cdn.jsdelivr.net/gh/Punpuf/shenzhen-mandarin-audio@main/words_aac_48k/hua4_she2_tian1_zu2.m4a) |
+| 朋友 | péng you | friend | [▶ play](https://cdn.jsdelivr.net/gh/carr-engineering/shenzhen-mandarin-audio@main/mandarin_words_aac_48k/peng2_you5.m4a) |
+| 谢谢 | xiè xie | thank you | [▶ play](https://cdn.jsdelivr.net/gh/carr-engineering/shenzhen-mandarin-audio@main/mandarin_words_aac_48k/xie4_xie5.m4a) |
+| 高兴 | gāo xìng | happy | [▶ play](https://cdn.jsdelivr.net/gh/carr-engineering/shenzhen-mandarin-audio@main/mandarin_words_aac_48k/gao1_xing4.m4a) |
+| 半途而废 | bàn tú ér fèi | to give up halfway | [▶ play](https://cdn.jsdelivr.net/gh/carr-engineering/shenzhen-mandarin-audio@main/mandarin_words_aac_48k/ban4_tu2_er2_fei4.m4a) |
+| 画蛇添足 | huà shé tiān zú | lit. to draw legs on a snake; fig. to ruin something by adding superfluous detail | [▶ play](https://cdn.jsdelivr.net/gh/carr-engineering/shenzhen-mandarin-audio@main/mandarin_words_aac_48k/hua4_she2_tian1_zu2.m4a) |
 
-## Syllable pronunciation
+## Mandarin syllable pronunciation
 
 Per-syllable audio for two speakers, covering the full set of Mandarin
 syllable–tone combinations. Per-voice totals (1467 files each):
@@ -77,7 +105,143 @@ The voice-1 set originally contained a syllable `ch5` where the
 voice-2 set had `q5`. Since the attached bopomofo list contains a
 listing for `q5` and not for `ch5`, the voice-1 file was corrected to `q5`.
 
-## Word pronunciation
+## Cantonese syllable pronunciation
+
+**5,358 Jyutping syllable–tone recordings**, one native Hong Kong male speaker
+(upstream speaker ID `kt`, voice 1 here), from **粵音資料集叢 (Jyut.net)**.
+
+
+### Source, licensing and processing
+
+- **Source:** [jyutnet/jyutnet-cantonese-syllables](https://github.com/jyutnet/jyutnet-cantonese-syllables),
+  pinned revision [`4f4204b03a`](https://github.com/jyutnet/jyutnet-cantonese-syllables/tree/4f4204b03a3694cb4451ffeda064bc1e6c71629f).
+- **Attribution:** **粵音資料集叢**.
+- **License:** [Creative Commons Attribution-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/).
+- **Opus:** original mono, 24 kbps Ogg Opus files copied **byte-for-byte**.
+  Only the directory hierarchy was flattened; Jyutping basenames are unchanged.
+- **AAC:** converted from the original Opus to AAC-LC at **48 kbps, mono,
+  24 kHz**, matching the Mandarin AAC settings.
+
+| Edition | Flat filename example | Audio files | Audio size |
+| --- | --- | ---: | ---: |
+| Original Opus 24k | `cantonese_syllables_voice1_opus_24k/gaa3.opus` | 5,358 | 19,218,618 bytes (18.33 MiB) |
+| AAC 48k | `cantonese_syllables_voice1_aac_48k/gaa3.m4a` | 5,358 | 45,852,769 bytes (43.73 MiB) |
+
+Sizes sum the audio files only, excluding license files, filesystem overhead,
+ZIP compression and Git history. Both editions use the same set of filenames.
+Use the numbered Jyutping directly; there is **no manifest**, spelling-alias
+layer, synthesized word set, or fallback audio from another dataset.
+
+### Quick listen
+
+| Jyutping | Opus 24k | AAC 48k |
+| --- | --- | --- |
+| `maa1` | [▶](https://cdn.jsdelivr.net/gh/carr-engineering/shenzhen-mandarin-audio@main/cantonese_syllables_voice1_opus_24k/maa1.opus) | [▶](https://cdn.jsdelivr.net/gh/carr-engineering/shenzhen-mandarin-audio@main/cantonese_syllables_voice1_aac_48k/maa1.m4a) |
+| `maa2` | [▶](https://cdn.jsdelivr.net/gh/carr-engineering/shenzhen-mandarin-audio@main/cantonese_syllables_voice1_opus_24k/maa2.opus) | [▶](https://cdn.jsdelivr.net/gh/carr-engineering/shenzhen-mandarin-audio@main/cantonese_syllables_voice1_aac_48k/maa2.m4a) |
+| `maa3` | [▶](https://cdn.jsdelivr.net/gh/carr-engineering/shenzhen-mandarin-audio@main/cantonese_syllables_voice1_opus_24k/maa3.opus) | [▶](https://cdn.jsdelivr.net/gh/carr-engineering/shenzhen-mandarin-audio@main/cantonese_syllables_voice1_aac_48k/maa3.m4a) |
+| `maa4` | [▶](https://cdn.jsdelivr.net/gh/carr-engineering/shenzhen-mandarin-audio@main/cantonese_syllables_voice1_opus_24k/maa4.opus) | [▶](https://cdn.jsdelivr.net/gh/carr-engineering/shenzhen-mandarin-audio@main/cantonese_syllables_voice1_aac_48k/maa4.m4a) |
+| `maa5` | [▶](https://cdn.jsdelivr.net/gh/carr-engineering/shenzhen-mandarin-audio@main/cantonese_syllables_voice1_opus_24k/maa5.opus) | [▶](https://cdn.jsdelivr.net/gh/carr-engineering/shenzhen-mandarin-audio@main/cantonese_syllables_voice1_aac_48k/maa5.m4a) |
+| `maa6` | [▶](https://cdn.jsdelivr.net/gh/carr-engineering/shenzhen-mandarin-audio@main/cantonese_syllables_voice1_opus_24k/maa6.opus) | [▶](https://cdn.jsdelivr.net/gh/carr-engineering/shenzhen-mandarin-audio@main/cantonese_syllables_voice1_aac_48k/maa6.m4a) |
+| `gaa3` (咖 in 咖啡) | [▶](https://cdn.jsdelivr.net/gh/carr-engineering/shenzhen-mandarin-audio@main/cantonese_syllables_voice1_opus_24k/gaa3.opus) | [▶](https://cdn.jsdelivr.net/gh/carr-engineering/shenzhen-mandarin-audio@main/cantonese_syllables_voice1_aac_48k/gaa3.m4a) |
+| `fe1` (啡 in 咖啡) | [▶](https://cdn.jsdelivr.net/gh/carr-engineering/shenzhen-mandarin-audio@main/cantonese_syllables_voice1_opus_24k/fe1.opus) | [▶](https://cdn.jsdelivr.net/gh/carr-engineering/shenzhen-mandarin-audio@main/cantonese_syllables_voice1_aac_48k/fe1.m4a) |
+
+### Dictionary coverage and known gaps
+
+The **14 October 2026 audit** compared this pinned inventory with
+`cccanto-webdist.txt`, CC-Canto version **2017-02-02**, not the separate
+CC-CEDICT Cantonese-reading supplement or an arbitrary merged dictionary.
+Of 34,335 entries, **34,283 (99.85%)** had fully resolved readings and audio
+coverage before corrections. There were 2,201 distinct numbered syllables,
+of which 2,175 had audio; 28 entries used missing syllables, and another
+24 had unresolved reading notation.
+
+
+#### Likely dictionary spelling inconsistencies
+
+| Dictionary syllable | Affected word and original reading | Suggested reading | Confidence / reference |
+| --- | --- | --- | --- |
+| `la1` | 啦 `la1` | `laa1` | High for vowel spelling; check intended particle sense. [Words.hk](https://words.hk/zidin/啦) |
+| `wa2` | 𢱑子 `wa2 zi2` | `waa2 zi2` | High. [LSHK table](https://github.com/lshk-org/jyutping-table) |
+| `seo4` | 瀡滑梯 `seo4 waat6 tai1` | `soe4 waat6 tai1` | High; transposed vowel spelling. [Words.hk](https://words.hk/zidin/瀡) |
+| `seo6` | 叨叨絮絮 `dou1 dou1 seo6 seoi6` | `dou1 dou1 seoi6 seoi6` | High for spelling; preferred tonal variant of the expression merits review. [Jyut.net](https://jyut.net/query?q=絮) |
+| `yat6` | 成日 `seng4 yat6` | `seng4 jat6` | High; Jyutping uses `j`. [LSHK table](https://github.com/lshk-org/jyutping-table) |
+| `ye5` | 演野 `jin2 ye5` | `jin2 je5` | High. [CantoDict](https://www.cantonese.sheik.co.uk/dictionary/characters/1085/?full=true) |
+| `yuk1` | 郁郁 `yuk1 yuk1` | `juk1 juk1` | High. [LSHK table](https://github.com/lshk-org/jyutping-table) |
+
+All suggested replacement syllables have audio, but original dictionary
+spellings remain unavailable when looked up literally.
+
+#### Readings requiring an editorial decision
+
+| Reading | Affected entry | Issue / candidates; no replacement applied |
+| --- | --- | --- |
+| `la5` | 啦, two entries | Vowel likely `laa`; intended particle tone unresolved. `laa1` and `laa5` files exist. |
+| `om1` | 媕 | References disagree between `om1` and `am1`. |
+| `moi4` | 氂 / 牦 | Some references list `moi4`; others support `mou4` or `lei4`. Review the intended sense. |
+
+#### Five attested syllables without recordings in this dataset
+
+| Missing syllable | Affected dictionary entries | Meaning |
+| --- | --- | --- |
+| `pet1` | 籮噼 / 籮Ｐｅｔ `lo1 pet1` | Buttocks |
+| `pet6` | 一坺 `jat1 pet6`; 濕坺坺 `sap1 pet6 pet6` | Lump of sticky material; wet/damp |
+| `nget6` | 老齧齧 / 老嚙嚙 `lou5 nget6 nget6` | Very old; tough/over-mature food |
+| `bet6` | 淋ｂａｔｂａｔ `nam4 bet6 bet6` | Soft and mushy; meek |
+| `tet6` | 扁ｐａｔｐａｔ `bin2 tet6 tet6` | Very flat |
+
+#### Other literal gaps and unresolved notation
+
+The audit also found English loanword/letter-name spellings `ben1`, `es1`,
+`jon1`, `plen1`, `pot1`, `wen1`, `p5`, `w5`, `r5`, `wet1`, and `yo1` in
+嗨喲 (“hey yo”). These are excluded from additional-recording priorities,
+but remain literal lookup gaps.
+
+The following **24 entries** contain unresolved notation (missing tone numbers,
+English fragments, or unromanized characters). They are documented unchanged:
+
+| Entry | Original reading | Unresolved token(s) |
+| --- | --- | --- |
+| 三Ｔ | `saam1 Ｔ` | `t` |
+| 二奶仔 | `ji6 naai zai2` | `naai` |
+| 去ｗｅｔ | `heoi3 ｗｅｔ` | `wet` |
+| 啱ｆｅｅｌ | `ngaam1ｆｅｅｌ` | `feel` |
+| 多啦Ａ夢 | `do1 laa1 Ａ mung6` | `a` |
+| 揸ｆｉｔ人 | `zaa1 ｆｉｔ jan4` | `fit` |
+| 揸ｆｉｔ | `zaa1ｆｉｔ` | `fit` |
+| 散ｂａｎｄ | `saan3ｂａｎｄ` | `band` |
+| 民族ＬＯＯＫ | `man4 zuk6ＬＯＯＫ` | `look` |
+| 貨Ｖａｎ | `fo3 Ｖａｎ` | `van` |
+| 阿ｓｉｒ | `aa3ｓｉｒ` | `sir` |
+| Ｈ５Ｎ１禽流感 | `Ｈ ng5 en1 jat1 kam4 lau4 gam2` | `h` |
+| Ｓｅｔ頭 | `set tau4` | `set` |
+| 一筆ＯＵＴ銷 | `jat1 bat1ＯＵＴ siu1` | `out` |
+| 揸ｌｉｆｔ人 | `zaa1ｌｉｆｔ jan4` | `lift` |
+| 訂親 | `ding can1` | `ding` |
+| 諗埋一面 | `nam maai4 jat1 min6` | `nam` |
+| 𧨾 | `tam` | `tam` |
+| 乞 | `hat` | `hat` |
+| 囪 | `tung` | `tung` |
+| 戸 | `戸` | `戸` |
+| 抦 | `beng` | `beng` |
+| 榲 | `榲` | `榲` |
+| 筓 | `筓` | `筓` |
+
+### Reproducing the import
+
+With Python 3, `ffmpeg` and `ffprobe` installed:
+
+```sh
+python3 scripts/import_jyutnet.py
+# Recheck originals, encodings and durations without regenerating audio:
+python3 scripts/import_jyutnet.py --verify-only
+```
+
+The importer verifies the pinned upstream Git blob hashes, rejects filename
+collisions, and decodes every file. It stores no runtime manifest or dictionary
+correction data. Release ZIPs contain the flat audio folder plus its attribution
+and license files.
+
+## Mandarin word pronunciation
 
 Whole-word audio for Mandarin words of **two or more syllables**, keyed by
 Hanyu Pinyin. Complements the syllable set above — single-character words are
@@ -154,10 +318,10 @@ filename (marked **✓**).
 > **A note on this table:** "I
 > went through each of these by listening to the recording and matching it
 > against the candidate readings as best as I could. But, since I'm
-> not a native speaker, there are certainly mistakes in here. Where none of 
-> the candidates were an HSK-level word, I gave priority to the more common 
+> not a native speaker, there are certainly mistakes in here. Where none of
+> the candidates were an HSK-level word, I gave priority to the more common
 > reading between the options.
-> Distinguishing neutral tone (5) from tones 2/4 by ear was often hard, 
+> Distinguishing neutral tone (5) from tones 2/4 by ear was often hard,
 > so those calls are the ones most likely to be wrong."
 
 <details>

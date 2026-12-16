@@ -1,0 +1,2953 @@
+{
+  "summary": {
+    "dictionary_file": "cccanto-webdist.txt",
+    "jyutnet_tree_sha": "4f4204b03a3694cb4451ffeda064bc1e6c71629f",
+    "audio_unique_syllables": 5358,
+    "entries": 34335,
+    "unparsed_entries": 0,
+    "syllable_occurrences": 79783,
+    "unique_dictionary_syllables": 2201,
+    "covered_unique_syllables": 2175,
+    "missing_audio_syllables": [
+      "ben1",
+      "bet6",
+      "es1",
+      "jon1",
+      "la1",
+      "la5",
+      "moi4",
+      "nget6",
+      "om1",
+      "p5",
+      "pet1",
+      "pet6",
+      "plen1",
+      "pot1",
+      "r5",
+      "seo4",
+      "seo6",
+      "tet6",
+      "w5",
+      "wa2",
+      "wen1",
+      "wet1",
+      "yat6",
+      "ye5",
+      "yo1",
+      "yuk1"
+    ],
+    "missing_audio_occurrences": 36,
+    "entries_missing_audio": 28,
+    "entries_with_unresolved_romanization": 24,
+    "entries_with_all_parsed_syllables_covered": 34307,
+    "fully_resolved_audio_entries": 34283,
+    "distinct_headwords_missing_audio": 26,
+    "dictionary_sha256": "95392fbfe3c1690dc5b1460ad29ee451d17cad75935c00d5af2d18913f9bd940",
+    "lshk_table_sha256": "0dbc5922fb886c0434bc58ff013f1ba9d332a721206b876e57b3314496b27b86",
+    "dictionary_syllables_in_lshk": 2037,
+    "dictionary_syllables_outside_lshk": 164,
+    "lshk_missing_audio_used_by_dictionary": [
+      "pet1",
+      "pet6",
+      "wet1"
+    ]
+  },
+  "missing_audio": {
+    "ben1": {
+      "occurrences": 1,
+      "entries": [
+        {
+          "line": 25236,
+          "word": "開Ｂａｎｄ",
+          "reading": "hoi1 ben1"
+        }
+      ]
+    },
+    "bet6": {
+      "occurrences": 2,
+      "entries": [
+        {
+          "line": 24239,
+          "word": "淋ｂａｔｂａｔ",
+          "reading": "nam4 bet6 bet6"
+        }
+      ]
+    },
+    "es1": {
+      "occurrences": 1,
+      "entries": [
+        {
+          "line": 24391,
+          "word": "玩ＳＭ",
+          "reading": "waan2 es1 em1"
+        }
+      ]
+    },
+    "jon1": {
+      "occurrences": 1,
+      "entries": [
+        {
+          "line": 23941,
+          "word": "新ｂｅｙｏｎｄ",
+          "reading": "san1 bi6 jon1"
+        }
+      ]
+    },
+    "la1": {
+      "occurrences": 1,
+      "entries": [
+        {
+          "line": 26591,
+          "word": "啦",
+          "reading": "la1"
+        }
+      ]
+    },
+    "la5": {
+      "occurrences": 2,
+      "entries": [
+        {
+          "line": 26593,
+          "word": "啦",
+          "reading": "la5"
+        },
+        {
+          "line": 26596,
+          "word": "啦",
+          "reading": "la5"
+        }
+      ]
+    },
+    "moi4": {
+      "occurrences": 1,
+      "entries": [
+        {
+          "line": 29484,
+          "word": "氂",
+          "reading": "moi4"
+        }
+      ]
+    },
+    "nget6": {
+      "occurrences": 4,
+      "entries": [
+        {
+          "line": 15254,
+          "word": "老齧齧",
+          "reading": "lou5 nget6 nget6"
+        },
+        {
+          "line": 24739,
+          "word": "老嚙嚙",
+          "reading": "lou5 nget6 nget6"
+        }
+      ]
+    },
+    "om1": {
+      "occurrences": 1,
+      "entries": [
+        {
+          "line": 27339,
+          "word": "媕",
+          "reading": "om1"
+        }
+      ]
+    },
+    "p5": {
+      "occurrences": 1,
+      "entries": [
+        {
+          "line": 5108,
+          "word": "夠ｐｏｗｅｒ",
+          "reading": "gau3 p5 o5 w5 e5 r5"
+        }
+      ]
+    },
+    "pet1": {
+      "occurrences": 2,
+      "entries": [
+        {
+          "line": 14568,
+          "word": "籮噼",
+          "reading": "lo1 pet1"
+        },
+        {
+          "line": 24674,
+          "word": "籮Ｐｅｔ",
+          "reading": "lo1 pet1"
+        }
+      ]
+    },
+    "pet6": {
+      "occurrences": 3,
+      "entries": [
+        {
+          "line": 89,
+          "word": "一坺",
+          "reading": "jat1 pet6"
+        },
+        {
+          "line": 11843,
+          "word": "濕坺坺",
+          "reading": "sap1 pet6 pet6"
+        }
+      ]
+    },
+    "plen1": {
+      "occurrences": 1,
+      "entries": [
+        {
+          "line": 25003,
+          "word": "豬仔Ｐｌａｎ",
+          "reading": "zyu1 zai2 plen1"
+        }
+      ]
+    },
+    "pot1": {
+      "occurrences": 1,
+      "entries": [
+        {
+          "line": 25375,
+          "word": "食ｐｏｒｔ",
+          "reading": "sik6 pot1"
+        }
+      ]
+    },
+    "r5": {
+      "occurrences": 1,
+      "entries": [
+        {
+          "line": 5108,
+          "word": "夠ｐｏｗｅｒ",
+          "reading": "gau3 p5 o5 w5 e5 r5"
+        }
+      ]
+    },
+    "seo4": {
+      "occurrences": 1,
+      "entries": [
+        {
+          "line": 11879,
+          "word": "瀡滑梯",
+          "reading": "seo4 waat6 tai1"
+        }
+      ]
+    },
+    "seo6": {
+      "occurrences": 1,
+      "entries": [
+        {
+          "line": 3349,
+          "word": "叨叨絮絮",
+          "reading": "dou1 dou1 seo6 seoi6"
+        }
+      ]
+    },
+    "tet6": {
+      "occurrences": 2,
+      "entries": [
+        {
+          "line": 23588,
+          "word": "扁ｐａｔｐａｔ",
+          "reading": "bin2 tet6 tet6"
+        }
+      ]
+    },
+    "w5": {
+      "occurrences": 1,
+      "entries": [
+        {
+          "line": 5108,
+          "word": "夠ｐｏｗｅｒ",
+          "reading": "gau3 p5 o5 w5 e5 r5"
+        }
+      ]
+    },
+    "wa2": {
+      "occurrences": 1,
+      "entries": [
+        {
+          "line": 23782,
+          "word": "𢱑子",
+          "reading": "wa2 zi2"
+        }
+      ]
+    },
+    "wen1": {
+      "occurrences": 1,
+      "entries": [
+        {
+          "line": 22364,
+          "word": "Ｖａｎ仔",
+          "reading": "wen1 zai2"
+        }
+      ]
+    },
+    "wet1": {
+      "occurrences": 1,
+      "entries": [
+        {
+          "line": 23045,
+          "word": "喺邊度Ｗｅｔ",
+          "reading": "hai2 bin1 dou6 wet1"
+        }
+      ]
+    },
+    "yat6": {
+      "occurrences": 1,
+      "entries": [
+        {
+          "line": 7792,
+          "word": "成日",
+          "reading": "seng4 yat6"
+        }
+      ]
+    },
+    "ye5": {
+      "occurrences": 1,
+      "entries": [
+        {
+          "line": 11779,
+          "word": "演野",
+          "reading": "jin2 ye5"
+        }
+      ]
+    },
+    "yo1": {
+      "occurrences": 1,
+      "entries": [
+        {
+          "line": 4295,
+          "word": "嗨喲",
+          "reading": "hei1 yo1"
+        }
+      ]
+    },
+    "yuk1": {
+      "occurrences": 2,
+      "entries": [
+        {
+          "line": 18401,
+          "word": "郁郁",
+          "reading": "yuk1 yuk1"
+        }
+      ]
+    }
+  },
+  "outside_lshk": {
+    "aan1": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 29448,
+          "word": "殷",
+          "reading": "aan1"
+        }
+      ]
+    },
+    "be4": {
+      "occurrences": 3,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 15490,
+          "word": "腍啤啤",
+          "reading": "nam4 be4 be4"
+        },
+        {
+          "line": 25408,
+          "word": "飲到啤啤乎",
+          "reading": "jam2 dou3 be4 be1 fu4"
+        }
+      ]
+    },
+    "ben1": {
+      "occurrences": 1,
+      "audio_available": false,
+      "examples": [
+        {
+          "line": 25236,
+          "word": "開Ｂａｎｄ",
+          "reading": "hoi1 ben1"
+        }
+      ]
+    },
+    "bet6": {
+      "occurrences": 2,
+      "audio_available": false,
+      "examples": [
+        {
+          "line": 24239,
+          "word": "淋ｂａｔｂａｔ",
+          "reading": "nam4 bet6 bet6"
+        }
+      ]
+    },
+    "bi6": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 23941,
+          "word": "新ｂｅｙｏｎｄ",
+          "reading": "san1 bi6 jon1"
+        }
+      ]
+    },
+    "bou4": {
+      "occurrences": 3,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 4669,
+          "word": "地埗",
+          "reading": "dei6 bou4"
+        },
+        {
+          "line": 4796,
+          "word": "埗頭",
+          "reading": "bou4 tau4"
+        },
+        {
+          "line": 27024,
+          "word": "埗",
+          "reading": "bou4"
+        }
+      ]
+    },
+    "caan5": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 29188,
+          "word": "棖",
+          "reading": "caan5"
+        }
+      ]
+    },
+    "cam6": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 32597,
+          "word": "譖",
+          "reading": "cam6"
+        }
+      ]
+    },
+    "cau5": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 28042,
+          "word": "愀",
+          "reading": "cau5"
+        }
+      ]
+    },
+    "cit1": {
+      "occurrences": 2,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 13859,
+          "word": "短切切",
+          "reading": "dyun2 cit1 cit1"
+        }
+      ]
+    },
+    "cyu1": {
+      "occurrences": 6,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 1914,
+          "word": "儲",
+          "reading": "cyu1"
+        },
+        {
+          "line": 27769,
+          "word": "廚",
+          "reading": "cyu1"
+        },
+        {
+          "line": 29352,
+          "word": "櫥",
+          "reading": "cyu1"
+        }
+      ]
+    },
+    "cyun5": {
+      "occurrences": 4,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 26326,
+          "word": "吮",
+          "reading": "cyun5"
+        },
+        {
+          "line": 29556,
+          "word": "沌",
+          "reading": "cyun5"
+        },
+        {
+          "line": 33665,
+          "word": "雋",
+          "reading": "cyun5"
+        }
+      ]
+    },
+    "daa4": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 23617,
+          "word": "打啤",
+          "reading": "daa4 bi1"
+        }
+      ]
+    },
+    "daai4": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 30232,
+          "word": "獃",
+          "reading": "daai4"
+        }
+      ]
+    },
+    "dang4": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 13268,
+          "word": "登登聲",
+          "reading": "dang4 dang2 seng1"
+        }
+      ]
+    },
+    "dek1": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 17703,
+          "word": "趯更",
+          "reading": "dek1 gaang1"
+        }
+      ]
+    },
+    "dep1": {
+      "occurrences": 2,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 26719,
+          "word": "嗒",
+          "reading": "dep1"
+        },
+        {
+          "line": 26722,
+          "word": "嗒",
+          "reading": "dep1"
+        }
+      ]
+    },
+    "di6": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 12445,
+          "word": "爹哋",
+          "reading": "de1 di6"
+        }
+      ]
+    },
+    "dim4": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 22926,
+          "word": "周身唔𠶧",
+          "reading": "zau1 san1 m4 dim4"
+        }
+      ]
+    },
+    "doe1": {
+      "occurrences": 3,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 4153,
+          "word": "啲多",
+          "reading": "di1 doe1"
+        },
+        {
+          "line": 26484,
+          "word": "哚",
+          "reading": "doe1"
+        },
+        {
+          "line": 28653,
+          "word": "撉",
+          "reading": "doe1"
+        }
+      ]
+    },
+    "doek6": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 32538,
+          "word": "諑",
+          "reading": "doek6"
+        }
+      ]
+    },
+    "dou4": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 8901,
+          "word": "摩度",
+          "reading": "mo1 dou4"
+        }
+      ]
+    },
+    "du1": {
+      "occurrences": 3,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 22967,
+          "word": "唔ｄｏ",
+          "reading": "m4 du1"
+        },
+        {
+          "line": 23577,
+          "word": "我唔ｄｏ",
+          "reading": "ngo5 m4 du1"
+        },
+        {
+          "line": 24989,
+          "word": "識ｄｏ",
+          "reading": "sik1 du1"
+        }
+      ]
+    },
+    "e5": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 5108,
+          "word": "夠ｐｏｗｅｒ",
+          "reading": "gau3 p5 o5 w5 e5 r5"
+        }
+      ]
+    },
+    "em1": {
+      "occurrences": 2,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 22358,
+          "word": "ＭＫ仔",
+          "reading": "em1 kei1 zai2"
+        },
+        {
+          "line": 24391,
+          "word": "玩ＳＭ",
+          "reading": "waan2 es1 em1"
+        }
+      ]
+    },
+    "en1": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 22356,
+          "word": "Ｈ５Ｎ１禽流感",
+          "reading": "Ｈ ng5 en1 jat1 kam4 lau4 gam2"
+        }
+      ]
+    },
+    "es1": {
+      "occurrences": 1,
+      "audio_available": false,
+      "examples": [
+        {
+          "line": 24391,
+          "word": "玩ＳＭ",
+          "reading": "waan2 es1 em1"
+        }
+      ]
+    },
+    "faak1": {
+      "occurrences": 2,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 28290,
+          "word": "拂",
+          "reading": "faak1"
+        },
+        {
+          "line": 29581,
+          "word": "沸",
+          "reading": "faak1"
+        }
+      ]
+    },
+    "faak3": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 34318,
+          "word": "𢪎",
+          "reading": "faak3"
+        }
+      ]
+    },
+    "fat3": {
+      "occurrences": 3,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 29606,
+          "word": "法",
+          "reading": "fat3"
+        },
+        {
+          "line": 30539,
+          "word": "發",
+          "reading": "fat3"
+        },
+        {
+          "line": 34019,
+          "word": "髮",
+          "reading": "fat3"
+        }
+      ]
+    },
+    "fe2": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 6606,
+          "word": "屙啡啡",
+          "reading": "o1 fe4 fe2"
+        }
+      ]
+    },
+    "fe4": {
+      "occurrences": 6,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 4112,
+          "word": "啡啡聲",
+          "reading": "fe4 fe4 seng1"
+        },
+        {
+          "line": 6606,
+          "word": "屙啡啡",
+          "reading": "o1 fe4 fe2"
+        },
+        {
+          "line": 11506,
+          "word": "淝低",
+          "reading": "fe4 dai1"
+        }
+      ]
+    },
+    "feng6": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 8682,
+          "word": "揈",
+          "reading": "feng6"
+        }
+      ]
+    },
+    "fi4": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 19979,
+          "word": "飛哩啡呢",
+          "reading": "fi4 li1 fe4 le4"
+        }
+      ]
+    },
+    "fik6": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 23597,
+          "word": "扐旗",
+          "reading": "fik6 kei4"
+        }
+      ]
+    },
+    "fim2": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 27949,
+          "word": "怎",
+          "reading": "fim2"
+        }
+      ]
+    },
+    "fing4": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 3460,
+          "word": "吊吊扔",
+          "reading": "diu3 diu3 fing4"
+        }
+      ]
+    },
+    "fit2": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 7875,
+          "word": "扉扉聲",
+          "reading": "fit4 fit2 seng1"
+        }
+      ]
+    },
+    "fit4": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 7875,
+          "word": "扉扉聲",
+          "reading": "fit4 fit2 seng1"
+        }
+      ]
+    },
+    "fiu1": {
+      "occurrences": 2,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 11936,
+          "word": "灰士",
+          "reading": "fiu1 si2"
+        },
+        {
+          "line": 23990,
+          "word": "有ｆｅｅｌ",
+          "reading": "jau5 fiu1"
+        }
+      ]
+    },
+    "fo6": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 32666,
+          "word": "貨",
+          "reading": "fo6"
+        }
+      ]
+    },
+    "fun3": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 26660,
+          "word": "喚",
+          "reading": "fun3"
+        }
+      ]
+    },
+    "gaak6": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 9879,
+          "word": "曱甴屎",
+          "reading": "gaak6 gaat6 si2"
+        }
+      ]
+    },
+    "gaang2": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 29168,
+          "word": "梗",
+          "reading": "gaang2"
+        }
+      ]
+    },
+    "gaap4": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 33745,
+          "word": "革",
+          "reading": "gaap4"
+        }
+      ]
+    },
+    "gaau6": {
+      "occurrences": 2,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 8943,
+          "word": "撈攪",
+          "reading": "laau2 gaau6"
+        },
+        {
+          "line": 24257,
+          "word": "澩嫪",
+          "reading": "laau2 gaau6"
+        }
+      ]
+    },
+    "gam4": {
+      "occurrences": 2,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 20953,
+          "word": "黃黚黚",
+          "reading": "wong4 gam4 gam4 / wong4 kam4 kam4"
+        }
+      ]
+    },
+    "ge1": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 30450,
+          "word": "痂",
+          "reading": "ge1"
+        }
+      ]
+    },
+    "gek1": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 12386,
+          "word": "爛ｇａｇ",
+          "reading": "laan6 gek1"
+        }
+      ]
+    },
+    "geoi4": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 30694,
+          "word": "瞿",
+          "reading": "geoi4"
+        }
+      ]
+    },
+    "gep2": {
+      "occurrences": 2,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 19861,
+          "word": "頭夾",
+          "reading": "tau4 gep2"
+        },
+        {
+          "line": 20641,
+          "word": "魚尾夾",
+          "reading": "jyu4 mei5 gep2"
+        }
+      ]
+    },
+    "gi4": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 23085,
+          "word": "嘰嘰咭咭",
+          "reading": "gi4 gi1 gat6 gat6"
+        }
+      ]
+    },
+    "goek4": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 4418,
+          "word": "噱噱聲",
+          "reading": "goek4 goek2 seng1"
+        }
+      ]
+    },
+    "gong6": {
+      "occurrences": 3,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 16406,
+          "word": "蟹弶",
+          "reading": "haai5 gong6"
+        },
+        {
+          "line": 29269,
+          "word": "槓",
+          "reading": "gong6"
+        },
+        {
+          "line": 32209,
+          "word": "螯",
+          "reading": "gong6"
+        }
+      ]
+    },
+    "gu4": {
+      "occurrences": 4,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 3740,
+          "word": "咕咕聲",
+          "reading": "gu4 gu2 seng1"
+        },
+        {
+          "line": 3741,
+          "word": "咕咕雀",
+          "reading": "gu4 gu1 zoek2"
+        },
+        {
+          "line": 10792,
+          "word": "死估估",
+          "reading": "sei2 gu4 gu4"
+        }
+      ]
+    },
+    "gwaang1": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 26482,
+          "word": "哐",
+          "reading": "gwaang1"
+        }
+      ]
+    },
+    "gwak6": {
+      "occurrences": 4,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 24593,
+          "word": "硬掘掘",
+          "reading": "ngaang6 gwak6 gwak6"
+        },
+        {
+          "line": 24595,
+          "word": "硬榾榾",
+          "reading": "ngaang6 gwak6 gwak6"
+        }
+      ]
+    },
+    "gwong6": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 32486,
+          "word": "誆",
+          "reading": "gwong6"
+        }
+      ]
+    },
+    "han1": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 28089,
+          "word": "慳",
+          "reading": "han1"
+        }
+      ]
+    },
+    "hang3": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 26560,
+          "word": "啃",
+          "reading": "hang3"
+        }
+      ]
+    },
+    "hei6": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 10970,
+          "word": "氣順",
+          "reading": "hei6 seon6"
+        }
+      ]
+    },
+    "heoi4": {
+      "occurrences": 2,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 4421,
+          "word": "㗾㗾聲",
+          "reading": "heoi4 heoi4 seng1"
+        }
+      ]
+    },
+    "hoe2": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 23082,
+          "word": "噓噓聲",
+          "reading": "hoe4 hoe2 seng1"
+        }
+      ]
+    },
+    "hou5": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 29663,
+          "word": "浩",
+          "reading": "hou5"
+        }
+      ]
+    },
+    "ik1": {
+      "occurrences": 4,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 8014,
+          "word": "打噎",
+          "reading": "daa2 ik1"
+        },
+        {
+          "line": 12191,
+          "word": "照X光",
+          "reading": "ziu3 ik1 si4 gwong1"
+        },
+        {
+          "line": 22365,
+          "word": "ＸＯ醬",
+          "reading": "ik1 si4 ou1 zoeng3"
+        }
+      ]
+    },
+    "ik4": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 23437,
+          "word": "巴Ｘ閉",
+          "reading": "baa1ik4 si4 bai3"
+        }
+      ]
+    },
+    "jaang1": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 3746,
+          "word": "咖央醬",
+          "reading": "gaa3 jaang1 zoeng3"
+        }
+      ]
+    },
+    "jai1": {
+      "occurrences": 3,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 9887,
+          "word": "曳曳",
+          "reading": "jai1 jai1"
+        },
+        {
+          "line": 28989,
+          "word": "曳",
+          "reading": "jai1"
+        }
+      ]
+    },
+    "jeng2": {
+      "occurrences": 2,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 2534,
+          "word": "刀光劍影",
+          "reading": "dou1 gwong1 gim3 jeng2"
+        },
+        {
+          "line": 27867,
+          "word": "影",
+          "reading": "jeng2"
+        }
+      ]
+    },
+    "jeoi1": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 33364,
+          "word": "錐",
+          "reading": "jeoi1"
+        }
+      ]
+    },
+    "jo3": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 26546,
+          "word": "唷",
+          "reading": "jo3"
+        }
+      ]
+    },
+    "jon1": {
+      "occurrences": 1,
+      "audio_available": false,
+      "examples": [
+        {
+          "line": 23941,
+          "word": "新ｂｅｙｏｎｄ",
+          "reading": "san1 bi6 jon1"
+        }
+      ]
+    },
+    "jung3": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 33669,
+          "word": "雍",
+          "reading": "jung3"
+        }
+      ]
+    },
+    "kaam4": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 28725,
+          "word": "㩒",
+          "reading": "kaam4"
+        }
+      ]
+    },
+    "kaan5": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 4497,
+          "word": "四暗刻",
+          "reading": "sei3 am3 kaan5"
+        }
+      ]
+    },
+    "kap3": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 22905,
+          "word": "吸格",
+          "reading": "kap3 gaak3"
+        }
+      ]
+    },
+    "kek3": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 26872,
+          "word": "噱",
+          "reading": "kek3"
+        }
+      ]
+    },
+    "keng1": {
+      "occurrences": 2,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 22350,
+          "word": "０靚ｋｅｎｔ",
+          "reading": "leng1 keng1"
+        },
+        {
+          "line": 22831,
+          "word": "半ｌａｎｇｋａｎｇ",
+          "reading": "bun3 lang1 keng1"
+        }
+      ]
+    },
+    "keng4": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 19645,
+          "word": "靈擎",
+          "reading": "ling4 keng4"
+        }
+      ]
+    },
+    "ki1": {
+      "occurrences": 3,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 4135,
+          "word": "啱ｋｅｙ",
+          "reading": "ngaam1 ki1"
+        },
+        {
+          "line": 22987,
+          "word": "唔啱ｋｅｙ",
+          "reading": "m4 ngaam1 ki1"
+        },
+        {
+          "line": 23279,
+          "word": "女ｋｅｅｐｅｒ",
+          "reading": "neoi2 ki1 paa2"
+        }
+      ]
+    },
+    "kit1": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 26439,
+          "word": "咭",
+          "reading": "kit1"
+        }
+      ]
+    },
+    "kit6": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 26037,
+          "word": "㓤",
+          "reading": "kit6"
+        }
+      ]
+    },
+    "koeng3": {
+      "occurrences": 2,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 27831,
+          "word": "強",
+          "reading": "koeng3"
+        },
+        {
+          "line": 27841,
+          "word": "彊",
+          "reading": "koeng3"
+        }
+      ]
+    },
+    "koeng6": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 27827,
+          "word": "弶",
+          "reading": "koeng6"
+        }
+      ]
+    },
+    "kui1": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 31353,
+          "word": "繪",
+          "reading": "kui1"
+        }
+      ]
+    },
+    "la1": {
+      "occurrences": 1,
+      "audio_available": false,
+      "examples": [
+        {
+          "line": 26591,
+          "word": "啦",
+          "reading": "la1"
+        }
+      ]
+    },
+    "la5": {
+      "occurrences": 2,
+      "audio_available": false,
+      "examples": [
+        {
+          "line": 26593,
+          "word": "啦",
+          "reading": "la5"
+        },
+        {
+          "line": 26596,
+          "word": "啦",
+          "reading": "la5"
+        }
+      ]
+    },
+    "laak2": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 23077,
+          "word": "嘞嘞聲",
+          "reading": "laak4 laak2 seng1"
+        }
+      ]
+    },
+    "laak4": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 23077,
+          "word": "嘞嘞聲",
+          "reading": "laak4 laak2 seng1"
+        }
+      ]
+    },
+    "lai3": {
+      "occurrences": 2,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 13676,
+          "word": "眼矋矋",
+          "reading": "ngaan5 lai3 lai3"
+        }
+      ]
+    },
+    "lak3": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 26794,
+          "word": "嘞",
+          "reading": "lak3"
+        }
+      ]
+    },
+    "lap2": {
+      "occurrences": 2,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 922,
+          "word": "亂立立",
+          "reading": "lyun6 lap6 lap2"
+        },
+        {
+          "line": 14358,
+          "word": "立立亂",
+          "reading": "lap6 lap2 lyun6"
+        }
+      ]
+    },
+    "lau3": {
+      "occurrences": 4,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 4349,
+          "word": "嘍口",
+          "reading": "lau3 hau2"
+        },
+        {
+          "line": 4350,
+          "word": "嘍打",
+          "reading": "lau3 daa2"
+        },
+        {
+          "line": 26772,
+          "word": "嘍",
+          "reading": "lau3"
+        }
+      ]
+    },
+    "ling3": {
+      "occurrences": 3,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 13595,
+          "word": "省到立立令",
+          "reading": "saang2 dou3 laap3 laap3 ling3"
+        },
+        {
+          "line": 14359,
+          "word": "立立令",
+          "reading": "laap3 laap3 ling3"
+        },
+        {
+          "line": 24642,
+          "word": "立立靚",
+          "reading": "laap6 laap6 ling3"
+        }
+      ]
+    },
+    "lip3": {
+      "occurrences": 2,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 28751,
+          "word": "擸",
+          "reading": "lip3"
+        },
+        {
+          "line": 30242,
+          "word": "獦",
+          "reading": "lip3"
+        }
+      ]
+    },
+    "loek1": {
+      "occurrences": 3,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 23747,
+          "word": "掠低",
+          "reading": "loek1 dai1"
+        },
+        {
+          "line": 23748,
+          "word": "掠水王",
+          "reading": "loek1 seoi2 wong4"
+        },
+        {
+          "line": 23749,
+          "word": "掠錢",
+          "reading": "loek1 cin2"
+        }
+      ]
+    },
+    "loeng1": {
+      "occurrences": 2,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 23333,
+          "word": "娘柄",
+          "reading": "loeng1 beng2"
+        },
+        {
+          "line": 24179,
+          "word": "沖涼涼",
+          "reading": "cung1 loeng4 loeng1"
+        }
+      ]
+    },
+    "lyut1": {
+      "occurrences": 6,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 11705,
+          "word": "滑捋捋",
+          "reading": "waat6 lyut1 lyut1"
+        },
+        {
+          "line": 12022,
+          "word": "烏劣劣",
+          "reading": "wu1 lyut1 lyut1"
+        },
+        {
+          "line": 24516,
+          "word": "白雪雪滑捋捋",
+          "reading": "baak6 syut1 syut1 waat6 lyut1 lyut1"
+        }
+      ]
+    },
+    "maak1": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 26791,
+          "word": "嘜",
+          "reading": "maak1"
+        }
+      ]
+    },
+    "mau3": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 26195,
+          "word": "卯",
+          "reading": "mau3"
+        }
+      ]
+    },
+    "moi4": {
+      "occurrences": 1,
+      "audio_available": false,
+      "examples": [
+        {
+          "line": 29484,
+          "word": "氂",
+          "reading": "moi4"
+        }
+      ]
+    },
+    "mok3": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 28628,
+          "word": "摸",
+          "reading": "mok3"
+        }
+      ]
+    },
+    "muk4": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 12682,
+          "word": "獐頭鼠目",
+          "reading": "zoeng1 tau4 syu2 muk4"
+        }
+      ]
+    },
+    "mut1": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 22714,
+          "word": "冇ｍｏｏｄ",
+          "reading": "mou5 mut1"
+        }
+      ]
+    },
+    "naan2": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 32748,
+          "word": "赧",
+          "reading": "naan2"
+        }
+      ]
+    },
+    "nam1": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 24734,
+          "word": "老冧",
+          "reading": "lou5 nam1"
+        }
+      ]
+    },
+    "nan1": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 11601,
+          "word": "渜",
+          "reading": "nan1"
+        }
+      ]
+    },
+    "nang2": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 32337,
+          "word": "褦",
+          "reading": "nang2"
+        }
+      ]
+    },
+    "neoi1": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 26935,
+          "word": "囡",
+          "reading": "neoi1"
+        }
+      ]
+    },
+    "nget6": {
+      "occurrences": 4,
+      "audio_available": false,
+      "examples": [
+        {
+          "line": 15254,
+          "word": "老齧齧",
+          "reading": "lou5 nget6 nget6"
+        },
+        {
+          "line": 24739,
+          "word": "老嚙嚙",
+          "reading": "lou5 nget6 nget6"
+        }
+      ]
+    },
+    "ngung6": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 16907,
+          "word": "詐癲賣戇",
+          "reading": "zaa3 din1 maai6 ngung6"
+        }
+      ]
+    },
+    "nit1": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 13884,
+          "word": "石叻",
+          "reading": "sek6 lik1 / sek6 nit1"
+        }
+      ]
+    },
+    "niu4": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 27403,
+          "word": "嬲",
+          "reading": "niu4"
+        }
+      ]
+    },
+    "noeng1": {
+      "occurrences": 2,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 5932,
+          "word": "娘丙",
+          "reading": "noeng1 bing2"
+        },
+        {
+          "line": 5934,
+          "word": "娘爆",
+          "reading": "noeng1 baau3"
+        }
+      ]
+    },
+    "ok1": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 26658,
+          "word": "喔",
+          "reading": "ok1"
+        }
+      ]
+    },
+    "om1": {
+      "occurrences": 1,
+      "audio_available": false,
+      "examples": [
+        {
+          "line": 27339,
+          "word": "媕",
+          "reading": "om1"
+        }
+      ]
+    },
+    "p5": {
+      "occurrences": 1,
+      "audio_available": false,
+      "examples": [
+        {
+          "line": 5108,
+          "word": "夠ｐｏｗｅｒ",
+          "reading": "gau3 p5 o5 w5 e5 r5"
+        }
+      ]
+    },
+    "peng2": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 11223,
+          "word": "油瓶",
+          "reading": "jau4 peng2"
+        }
+      ]
+    },
+    "pi1": {
+      "occurrences": 2,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 22646,
+          "word": "做ＰＲ",
+          "reading": "zou6 pi1 aa1 lou4"
+        },
+        {
+          "line": 25237,
+          "word": "開Ｐ",
+          "reading": "hoi1 pi1"
+        }
+      ]
+    },
+    "plen1": {
+      "occurrences": 1,
+      "audio_available": false,
+      "examples": [
+        {
+          "line": 25003,
+          "word": "豬仔Ｐｌａｎ",
+          "reading": "zyu1 zai2 plen1"
+        }
+      ]
+    },
+    "pot1": {
+      "occurrences": 1,
+      "audio_available": false,
+      "examples": [
+        {
+          "line": 25375,
+          "word": "食ｐｏｒｔ",
+          "reading": "sik6 pot1"
+        }
+      ]
+    },
+    "pun6": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 29773,
+          "word": "湓",
+          "reading": "pun6"
+        }
+      ]
+    },
+    "r5": {
+      "occurrences": 1,
+      "audio_available": false,
+      "examples": [
+        {
+          "line": 5108,
+          "word": "夠ｐｏｗｅｒ",
+          "reading": "gau3 p5 o5 w5 e5 r5"
+        }
+      ]
+    },
+    "saa4": {
+      "occurrences": 6,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 9787,
+          "word": "時哩沙啦",
+          "reading": "si4 li1 saa4 laa4"
+        },
+        {
+          "line": 11151,
+          "word": "沙哩弄銃",
+          "reading": "saa4 li1 lung6 cung3"
+        },
+        {
+          "line": 11161,
+          "word": "沙沙滾",
+          "reading": "saa4 saa4 gwan2"
+        }
+      ]
+    },
+    "sai4": {
+      "occurrences": 2,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 14401,
+          "word": "笑口噬噬",
+          "reading": "siu3 hau2 sai4 sai4"
+        }
+      ]
+    },
+    "sang4": {
+      "occurrences": 2,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 10932,
+          "word": "毛鬙鬙",
+          "reading": "mou4 sang4 sang4"
+        }
+      ]
+    },
+    "sap3": {
+      "occurrences": 2,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 29930,
+          "word": "澀",
+          "reading": "sap3"
+        },
+        {
+          "line": 33699,
+          "word": "霎",
+          "reading": "sap3"
+        }
+      ]
+    },
+    "seo4": {
+      "occurrences": 1,
+      "audio_available": false,
+      "examples": [
+        {
+          "line": 11879,
+          "word": "瀡滑梯",
+          "reading": "seo4 waat6 tai1"
+        }
+      ]
+    },
+    "seo6": {
+      "occurrences": 1,
+      "audio_available": false,
+      "examples": [
+        {
+          "line": 3349,
+          "word": "叨叨絮絮",
+          "reading": "dou1 dou1 seo6 seoi6"
+        }
+      ]
+    },
+    "seu4": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 32138,
+          "word": "蛇",
+          "reading": "seu4"
+        }
+      ]
+    },
+    "sit1": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 12351,
+          "word": "爆ｓｅｅｄ",
+          "reading": "baau3 sit1"
+        }
+      ]
+    },
+    "sou4": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 8376,
+          "word": "拉蘇",
+          "reading": "laai1 sou4"
+        }
+      ]
+    },
+    "suk2": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 32416,
+          "word": "觫",
+          "reading": "suk2"
+        }
+      ]
+    },
+    "taa4": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 25710,
+          "word": "佗",
+          "reading": "taa4"
+        }
+      ]
+    },
+    "tai6": {
+      "occurrences": 3,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 27309,
+          "word": "娣",
+          "reading": "tai6"
+        },
+        {
+          "line": 27816,
+          "word": "弟",
+          "reading": "tai6"
+        },
+        {
+          "line": 28002,
+          "word": "悌",
+          "reading": "tai6"
+        }
+      ]
+    },
+    "tei1": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 23991,
+          "word": "有Ｔａｓｔｅ",
+          "reading": "jau5 tei1 si2"
+        }
+      ]
+    },
+    "teng3": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 31755,
+          "word": "艇",
+          "reading": "teng3"
+        }
+      ]
+    },
+    "teon4": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 26937,
+          "word": "囤",
+          "reading": "teon4"
+        }
+      ]
+    },
+    "tet6": {
+      "occurrences": 2,
+      "audio_available": false,
+      "examples": [
+        {
+          "line": 23588,
+          "word": "扁ｐａｔｐａｔ",
+          "reading": "bin2 tet6 tet6"
+        }
+      ]
+    },
+    "ti1": {
+      "occurrences": 4,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 6018,
+          "word": "孖T",
+          "reading": "maa1 ti1"
+        },
+        {
+          "line": 22361,
+          "word": "Ｔ恤衫",
+          "reading": "ti1 seot1 saam1"
+        },
+        {
+          "line": 23344,
+          "word": "孖Ｔ",
+          "reading": "maa1 ti1"
+        }
+      ]
+    },
+    "to6": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 33927,
+          "word": "馱",
+          "reading": "to6"
+        }
+      ]
+    },
+    "tong6": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 11303,
+          "word": "泮塘",
+          "reading": "pun3 tong6"
+        }
+      ]
+    },
+    "tung6": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 27009,
+          "word": "垌",
+          "reading": "tung6"
+        }
+      ]
+    },
+    "tyut1": {
+      "occurrences": 4,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 1979,
+          "word": "光脫脫",
+          "reading": "gwong1 tyut1 tyut1"
+        },
+        {
+          "line": 11711,
+          "word": "滑脫脫",
+          "reading": "waat6 tyut1 tyut1"
+        }
+      ]
+    },
+    "w5": {
+      "occurrences": 1,
+      "audio_available": false,
+      "examples": [
+        {
+          "line": 5108,
+          "word": "夠ｐｏｗｅｒ",
+          "reading": "gau3 p5 o5 w5 e5 r5"
+        }
+      ]
+    },
+    "wa2": {
+      "occurrences": 1,
+      "audio_available": false,
+      "examples": [
+        {
+          "line": 23782,
+          "word": "𢱑子",
+          "reading": "wa2 zi2"
+        }
+      ]
+    },
+    "waai3": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 4959,
+          "word": "壞鬼",
+          "reading": "waai3 gwai2"
+        }
+      ]
+    },
+    "wat3": {
+      "occurrences": 2,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 28849,
+          "word": "斡",
+          "reading": "waat3 /wat3"
+        },
+        {
+          "line": 31995,
+          "word": "蔚",
+          "reading": "wat3"
+        }
+      ]
+    },
+    "wen1": {
+      "occurrences": 1,
+      "audio_available": false,
+      "examples": [
+        {
+          "line": 22364,
+          "word": "Ｖａｎ仔",
+          "reading": "wen1 zai2"
+        }
+      ]
+    },
+    "wou1": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 26365,
+          "word": "㕵",
+          "reading": "wou1"
+        }
+      ]
+    },
+    "yat6": {
+      "occurrences": 1,
+      "audio_available": false,
+      "examples": [
+        {
+          "line": 7792,
+          "word": "成日",
+          "reading": "seng4 yat6"
+        }
+      ]
+    },
+    "ye5": {
+      "occurrences": 1,
+      "audio_available": false,
+      "examples": [
+        {
+          "line": 11779,
+          "word": "演野",
+          "reading": "jin2 ye5"
+        }
+      ]
+    },
+    "yo1": {
+      "occurrences": 1,
+      "audio_available": false,
+      "examples": [
+        {
+          "line": 4295,
+          "word": "嗨喲",
+          "reading": "hei1 yo1"
+        }
+      ]
+    },
+    "yuk1": {
+      "occurrences": 2,
+      "audio_available": false,
+      "examples": [
+        {
+          "line": 18401,
+          "word": "郁郁",
+          "reading": "yuk1 yuk1"
+        }
+      ]
+    },
+    "yut6": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 23536,
+          "word": "愈窮愈見鬼",
+          "reading": "yut6 kung4 jyu6 gin3 gwai2"
+        }
+      ]
+    },
+    "zaa4": {
+      "occurrences": 9,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 3719,
+          "word": "咋咋聲",
+          "reading": "zaa4 zaa2 seng1"
+        },
+        {
+          "line": 3720,
+          "word": "咋咋臨",
+          "reading": "zaa4 zaa4 lam4"
+        },
+        {
+          "line": 4255,
+          "word": "喳喳聲",
+          "reading": "zaa4 zaa2 seng1"
+        }
+      ]
+    },
+    "zam4": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 22904,
+          "word": "吱吱斟",
+          "reading": "zi4 zi4 zam4"
+        }
+      ]
+    },
+    "zeot3": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 31225,
+          "word": "絀",
+          "reading": "zeot3"
+        }
+      ]
+    },
+    "zeu6": {
+      "occurrences": 3,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 23089,
+          "word": "噍低",
+          "reading": "zeu6 dai1"
+        },
+        {
+          "line": 26842,
+          "word": "噍",
+          "reading": "zeu6"
+        },
+        {
+          "line": 34297,
+          "word": "𡁻",
+          "reading": "zeu6"
+        }
+      ]
+    },
+    "zi5": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 33662,
+          "word": "雉",
+          "reading": "zi5"
+        }
+      ]
+    },
+    "zin5": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 28647,
+          "word": "㨴",
+          "reading": "zin5"
+        }
+      ]
+    },
+    "zing4": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 33578,
+          "word": "陘",
+          "reading": "zing4"
+        }
+      ]
+    },
+    "zo1": {
+      "occurrences": 3,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 19099,
+          "word": "阿吱阿咗",
+          "reading": "aa3 zi1 aa3 zo1"
+        },
+        {
+          "line": 19121,
+          "word": "阿支阿左",
+          "reading": "aa3 zi1 aa3 zo1"
+        },
+        {
+          "line": 22997,
+          "word": "唔好阿吱阿咗",
+          "reading": "m4 hou2 aa3 zi1 aa3 zo1"
+        }
+      ]
+    },
+    "zo5": {
+      "occurrences": 1,
+      "audio_available": true,
+      "examples": [
+        {
+          "line": 4710,
+          "word": "坐低",
+          "reading": "zo5 dai1"
+        }
+      ]
+    }
+  },
+  "unresolved_readings": [
+    {
+      "line": 344,
+      "word": "三Ｔ",
+      "reading": "saam1 Ｔ",
+      "unresolved": [
+        "t"
+      ]
+    },
+    {
+      "line": 968,
+      "word": "二奶仔",
+      "reading": "ji6 naai zai2",
+      "unresolved": [
+        "naai"
+      ]
+    },
+    {
+      "line": 3156,
+      "word": "去ｗｅｔ",
+      "reading": "heoi3 ｗｅｔ",
+      "unresolved": [
+        "wet"
+      ]
+    },
+    {
+      "line": 4127,
+      "word": "啱ｆｅｅｌ",
+      "reading": "ngaam1ｆｅｅｌ",
+      "unresolved": [
+        "feel"
+      ]
+    },
+    {
+      "line": 5057,
+      "word": "多啦Ａ夢",
+      "reading": "do1 laa1 Ａ mung6",
+      "unresolved": [
+        "a"
+      ]
+    },
+    {
+      "line": 8739,
+      "word": "揸ｆｉｔ人",
+      "reading": "zaa1 ｆｉｔ jan4",
+      "unresolved": [
+        "fit"
+      ]
+    },
+    {
+      "line": 8740,
+      "word": "揸ｆｉｔ",
+      "reading": "zaa1ｆｉｔ",
+      "unresolved": [
+        "fit"
+      ]
+    },
+    {
+      "line": 9411,
+      "word": "散ｂａｎｄ",
+      "reading": "saan3ｂａｎｄ",
+      "unresolved": [
+        "band"
+      ]
+    },
+    {
+      "line": 10947,
+      "word": "民族ＬＯＯＫ",
+      "reading": "man4 zuk6ＬＯＯＫ",
+      "unresolved": [
+        "look"
+      ]
+    },
+    {
+      "line": 17381,
+      "word": "貨Ｖａｎ",
+      "reading": "fo3 Ｖａｎ",
+      "unresolved": [
+        "van"
+      ]
+    },
+    {
+      "line": 19086,
+      "word": "阿ｓｉｒ",
+      "reading": "aa3ｓｉｒ",
+      "unresolved": [
+        "sir"
+      ]
+    },
+    {
+      "line": 22356,
+      "word": "Ｈ５Ｎ１禽流感",
+      "reading": "Ｈ ng5 en1 jat1 kam4 lau4 gam2",
+      "unresolved": [
+        "h"
+      ]
+    },
+    {
+      "line": 22360,
+      "word": "Ｓｅｔ頭",
+      "reading": "set tau4",
+      "unresolved": [
+        "set"
+      ]
+    },
+    {
+      "line": 22405,
+      "word": "一筆ＯＵＴ銷",
+      "reading": "jat1 bat1ＯＵＴ siu1",
+      "unresolved": [
+        "out"
+      ]
+    },
+    {
+      "line": 23771,
+      "word": "揸ｌｉｆｔ人",
+      "reading": "zaa1ｌｉｆｔ jan4",
+      "unresolved": [
+        "lift"
+      ]
+    },
+    {
+      "line": 24949,
+      "word": "訂親",
+      "reading": "ding can1",
+      "unresolved": [
+        "ding"
+      ]
+    },
+    {
+      "line": 24967,
+      "word": "諗埋一面",
+      "reading": "nam maai4 jat1 min6",
+      "unresolved": [
+        "nam"
+      ]
+    },
+    {
+      "line": 24970,
+      "word": "𧨾",
+      "reading": "tam",
+      "unresolved": [
+        "tam"
+      ]
+    },
+    {
+      "line": 25585,
+      "word": "乞",
+      "reading": "hat",
+      "unresolved": [
+        "hat"
+      ]
+    },
+    {
+      "line": 26942,
+      "word": "囪",
+      "reading": "tung",
+      "unresolved": [
+        "tung"
+      ]
+    },
+    {
+      "line": 28181,
+      "word": "戸",
+      "reading": "戸",
+      "unresolved": [
+        "戸"
+      ]
+    },
+    {
+      "line": 28268,
+      "word": "抦",
+      "reading": "beng",
+      "unresolved": [
+        "beng"
+      ]
+    },
+    {
+      "line": 29257,
+      "word": "榲",
+      "reading": "榲",
+      "unresolved": [
+        "榲"
+      ]
+    },
+    {
+      "line": 31050,
+      "word": "筓",
+      "reading": "筓",
+      "unresolved": [
+        "筓"
+      ]
+    }
+  ],
+  "unparsed_entries": [],
+  "expanded_changed_tones": {
+    "hang4*haang4": 1,
+    "cin4*2": 2,
+    "dei6*2": 1,
+    "lyun6*2": 1,
+    "cyu4*2": 1,
+    "laang5*1": 1,
+    "leon4*2": 1,
+    "ming4*meng2": 1,
+    "mei5*1": 1,
+    "maa1*3": 1,
+    "dou3*2": 3,
+    "zing3*zeng3": 1,
+    "hung4*2": 1,
+    "si4*2": 1,
+    "zing6*zing2": 1,
+    "paau4*2": 2
+  },
+  "method": {
+    "dictionary_version": "2017-02-02",
+    "reading_field": "Cantonese romanization in braces; Mandarin Pinyin ignored",
+    "normalization": [
+      "Lowercase and Unicode NFKC normalization",
+      "Split concatenated numbered syllables",
+      "Join separated syllable and tone digit, e.g. mat 6 -> mat6",
+      "Expand changed-tone annotations, preserving base and alternate readings",
+      "Ignore punctuation and variant separators",
+      "Leave unnumbered romanization, English fragments, and non-romanized readings unresolved"
+    ],
+    "comparison": "Exact syllable-plus-tone filename match; no automatic spelling corrections or tone substitution",
+    "limitations": "Coverage verifies file availability, not recording accuracy or naturalness; unresolved English fragments require interpretation."
+  },
+  "affected_entries": [
+    {
+      "line": 89,
+      "word": "一坺",
+      "simplified": "一坺",
+      "reading": "jat1 pet6",
+      "missing_audio": [
+        "pet6"
+      ]
+    },
+    {
+      "line": 3349,
+      "word": "叨叨絮絮",
+      "simplified": "叨叨絮絮",
+      "reading": "dou1 dou1 seo6 seoi6",
+      "missing_audio": [
+        "seo6"
+      ]
+    },
+    {
+      "line": 4295,
+      "word": "嗨喲",
+      "simplified": "嗨哟",
+      "reading": "hei1 yo1",
+      "missing_audio": [
+        "yo1"
+      ]
+    },
+    {
+      "line": 5108,
+      "word": "夠ｐｏｗｅｒ",
+      "simplified": "夠ｐｏｗｅｒ",
+      "reading": "gau3 p5 o5 w5 e5 r5",
+      "missing_audio": [
+        "p5",
+        "r5",
+        "w5"
+      ]
+    },
+    {
+      "line": 7792,
+      "word": "成日",
+      "simplified": "成日",
+      "reading": "seng4 yat6",
+      "missing_audio": [
+        "yat6"
+      ]
+    },
+    {
+      "line": 11779,
+      "word": "演野",
+      "simplified": "演野",
+      "reading": "jin2 ye5",
+      "missing_audio": [
+        "ye5"
+      ]
+    },
+    {
+      "line": 11843,
+      "word": "濕坺坺",
+      "simplified": "濕坺坺",
+      "reading": "sap1 pet6 pet6",
+      "missing_audio": [
+        "pet6"
+      ]
+    },
+    {
+      "line": 11879,
+      "word": "瀡滑梯",
+      "simplified": "瀡滑梯",
+      "reading": "seo4 waat6 tai1",
+      "missing_audio": [
+        "seo4"
+      ]
+    },
+    {
+      "line": 14568,
+      "word": "籮噼",
+      "simplified": "箩噼",
+      "reading": "lo1 pet1",
+      "missing_audio": [
+        "pet1"
+      ]
+    },
+    {
+      "line": 15254,
+      "word": "老齧齧",
+      "simplified": "老齧齧",
+      "reading": "lou5 nget6 nget6",
+      "missing_audio": [
+        "nget6"
+      ]
+    },
+    {
+      "line": 18401,
+      "word": "郁郁",
+      "simplified": "郁郁",
+      "reading": "yuk1 yuk1",
+      "missing_audio": [
+        "yuk1"
+      ]
+    },
+    {
+      "line": 22364,
+      "word": "Ｖａｎ仔",
+      "simplified": "Ｖａｎ仔",
+      "reading": "wen1 zai2",
+      "missing_audio": [
+        "wen1"
+      ]
+    },
+    {
+      "line": 23045,
+      "word": "喺邊度Ｗｅｔ",
+      "simplified": "喺边度Ｗｅｔ",
+      "reading": "hai2 bin1 dou6 wet1",
+      "missing_audio": [
+        "wet1"
+      ]
+    },
+    {
+      "line": 23588,
+      "word": "扁ｐａｔｐａｔ",
+      "simplified": "扁ｐａｔｐａｔ",
+      "reading": "bin2 tet6 tet6",
+      "missing_audio": [
+        "tet6"
+      ]
+    },
+    {
+      "line": 23782,
+      "word": "𢱑子",
+      "simplified": "𢱑子",
+      "reading": "wa2 zi2",
+      "missing_audio": [
+        "wa2"
+      ]
+    },
+    {
+      "line": 23941,
+      "word": "新ｂｅｙｏｎｄ",
+      "simplified": "新ｂｅｙｏｎｄ",
+      "reading": "san1 bi6 jon1",
+      "missing_audio": [
+        "jon1"
+      ]
+    },
+    {
+      "line": 24239,
+      "word": "淋ｂａｔｂａｔ",
+      "simplified": "淋ｂａｔｂａｔ",
+      "reading": "nam4 bet6 bet6",
+      "missing_audio": [
+        "bet6"
+      ]
+    },
+    {
+      "line": 24391,
+      "word": "玩ＳＭ",
+      "simplified": "玩ＳＭ",
+      "reading": "waan2 es1 em1",
+      "missing_audio": [
+        "es1"
+      ]
+    },
+    {
+      "line": 24674,
+      "word": "籮Ｐｅｔ",
+      "simplified": "箩Ｐｅｔ",
+      "reading": "lo1 pet1",
+      "missing_audio": [
+        "pet1"
+      ]
+    },
+    {
+      "line": 24739,
+      "word": "老嚙嚙",
+      "simplified": "老啮啮",
+      "reading": "lou5 nget6 nget6",
+      "missing_audio": [
+        "nget6"
+      ]
+    },
+    {
+      "line": 25003,
+      "word": "豬仔Ｐｌａｎ",
+      "simplified": "猪仔Ｐｌａｎ",
+      "reading": "zyu1 zai2 plen1",
+      "missing_audio": [
+        "plen1"
+      ]
+    },
+    {
+      "line": 25236,
+      "word": "開Ｂａｎｄ",
+      "simplified": "开Ｂａｎｄ",
+      "reading": "hoi1 ben1",
+      "missing_audio": [
+        "ben1"
+      ]
+    },
+    {
+      "line": 25375,
+      "word": "食ｐｏｒｔ",
+      "simplified": "食ｐｏｒｔ",
+      "reading": "sik6 pot1",
+      "missing_audio": [
+        "pot1"
+      ]
+    },
+    {
+      "line": 26591,
+      "word": "啦",
+      "simplified": "啦",
+      "reading": "la1",
+      "missing_audio": [
+        "la1"
+      ]
+    },
+    {
+      "line": 26593,
+      "word": "啦",
+      "simplified": "啦",
+      "reading": "la5",
+      "missing_audio": [
+        "la5"
+      ]
+    },
+    {
+      "line": 26596,
+      "word": "啦",
+      "simplified": "啦",
+      "reading": "la5",
+      "missing_audio": [
+        "la5"
+      ]
+    },
+    {
+      "line": 27339,
+      "word": "媕",
+      "simplified": "媕",
+      "reading": "om1",
+      "missing_audio": [
+        "om1"
+      ]
+    },
+    {
+      "line": 29484,
+      "word": "氂",
+      "simplified": "牦",
+      "reading": "moi4",
+      "missing_audio": [
+        "moi4"
+      ]
+    }
+  ],
+  "dictionary_attribution": {
+    "source": "CC-Canto version 2017-02-02",
+    "url": "https://cccanto.org/",
+    "copyright": "Copyright (c) 2015-17 Pleco Inc.",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  }
+}

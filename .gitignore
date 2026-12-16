@@ -1,0 +1,20 @@
+# OS and Python working files
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+
+# Generated archives and local research/downloads
+/dist/
+/analysis/
+
+# Separately hosted listening prototype (includes its own Git history)
+/listening-studio/
+
+# Local Mandarin investigations, outside the distributable dataset
+/reports/chen-wang-originals-search.md
+/reports/chen-wang-tone5-audit.md
+/scripts/analyze_silence.py
+/scripts/build_silence_report.py
+/scripts/silence_report.html
+/scripts/silence_view.html
