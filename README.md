@@ -3,12 +3,12 @@
 
 <div align="center">
 
-| | Opus (bitrate shown per set) | AAC 48k | Opus 24k, silence trimmed |
-| --- | --- | --- | --- |
-| Mandarin syllables — voice 1 | [![Download](https://img.shields.io/badge/⬇-download-2ea44f?style=for-the-badge)](https://github.com/carr-engineering/shenzhen-mandarin-audio/releases/latest/download/mandarin-syllables-voice1-opus-48k.zip) | [![Download](https://img.shields.io/badge/⬇-download-2ea44f?style=for-the-badge)](https://github.com/carr-engineering/shenzhen-mandarin-audio/releases/latest/download/mandarin-syllables-voice1-aac-48k.zip) | [![Download](https://img.shields.io/badge/⬇-download-2ea44f?style=for-the-badge)](https://github.com/carr-engineering/shenzhen-mandarin-audio/releases/latest/download/mandarin-syllables-voice1-opus-24k.zip) |
-| Mandarin syllables — voice 2 | [![Download](https://img.shields.io/badge/⬇-download-2ea44f?style=for-the-badge)](https://github.com/carr-engineering/shenzhen-mandarin-audio/releases/latest/download/mandarin-syllables-voice2-opus-48k.zip) | [![Download](https://img.shields.io/badge/⬇-download-2ea44f?style=for-the-badge)](https://github.com/carr-engineering/shenzhen-mandarin-audio/releases/latest/download/mandarin-syllables-voice2-aac-48k.zip) | [![Download](https://img.shields.io/badge/⬇-download-2ea44f?style=for-the-badge)](https://github.com/carr-engineering/shenzhen-mandarin-audio/releases/latest/download/mandarin-syllables-voice2-opus-24k.zip) |
-| Mandarin words (2+ syllables) | [![Download](https://img.shields.io/badge/⬇-download-2ea44f?style=for-the-badge)](https://github.com/carr-engineering/shenzhen-mandarin-audio/releases/latest/download/mandarin-words-opus-48k.zip) | [![Download](https://img.shields.io/badge/⬇-download-2ea44f?style=for-the-badge)](https://github.com/carr-engineering/shenzhen-mandarin-audio/releases/latest/download/mandarin-words-aac-48k.zip) | [![Download](https://img.shields.io/badge/⬇-download-2ea44f?style=for-the-badge)](https://github.com/carr-engineering/shenzhen-mandarin-audio/releases/latest/download/mandarin-words-opus-24k.zip) |
-| Cantonese syllables — voice 1 | [![Download](https://img.shields.io/badge/⬇-download-2ea44f?style=for-the-badge)](https://github.com/carr-engineering/shenzhen-mandarin-audio/releases/latest/download/cantonese-syllables-voice1-opus-24k.zip) | [![Download](https://img.shields.io/badge/⬇-download-2ea44f?style=for-the-badge)](https://github.com/carr-engineering/shenzhen-mandarin-audio/releases/latest/download/cantonese-syllables-voice1-aac-48k.zip) | (already 24 kbps) |
+| | Opus (bitrate shown per set) | AAC 48k | Opus 24k, silence trimmed | Opus 16k, silence trimmed |
+| --- | --- | --- | --- | --- |
+| Mandarin syllables — voice 1 | [![Download](https://img.shields.io/badge/⬇-download-2ea44f?style=for-the-badge)](https://github.com/carr-engineering/shenzhen-mandarin-audio/releases/latest/download/mandarin-syllables-voice1-opus-48k.zip) | [![Download](https://img.shields.io/badge/⬇-download-2ea44f?style=for-the-badge)](https://github.com/carr-engineering/shenzhen-mandarin-audio/releases/latest/download/mandarin-syllables-voice1-aac-48k.zip) | [![Download](https://img.shields.io/badge/⬇-download-2ea44f?style=for-the-badge)](https://github.com/carr-engineering/shenzhen-mandarin-audio/releases/latest/download/mandarin-syllables-voice1-opus-24k.zip) | [![Download](https://img.shields.io/badge/⬇-download-2ea44f?style=for-the-badge)](https://github.com/carr-engineering/shenzhen-mandarin-audio/releases/latest/download/mandarin-syllables-voice1-opus-16k.zip) |
+| Mandarin syllables — voice 2 | [![Download](https://img.shields.io/badge/⬇-download-2ea44f?style=for-the-badge)](https://github.com/carr-engineering/shenzhen-mandarin-audio/releases/latest/download/mandarin-syllables-voice2-opus-48k.zip) | [![Download](https://img.shields.io/badge/⬇-download-2ea44f?style=for-the-badge)](https://github.com/carr-engineering/shenzhen-mandarin-audio/releases/latest/download/mandarin-syllables-voice2-aac-48k.zip) | [![Download](https://img.shields.io/badge/⬇-download-2ea44f?style=for-the-badge)](https://github.com/carr-engineering/shenzhen-mandarin-audio/releases/latest/download/mandarin-syllables-voice2-opus-24k.zip) | [![Download](https://img.shields.io/badge/⬇-download-2ea44f?style=for-the-badge)](https://github.com/carr-engineering/shenzhen-mandarin-audio/releases/latest/download/mandarin-syllables-voice2-opus-16k.zip) |
+| Mandarin words (2+ syllables) | [![Download](https://img.shields.io/badge/⬇-download-2ea44f?style=for-the-badge)](https://github.com/carr-engineering/shenzhen-mandarin-audio/releases/latest/download/mandarin-words-opus-48k.zip) | [![Download](https://img.shields.io/badge/⬇-download-2ea44f?style=for-the-badge)](https://github.com/carr-engineering/shenzhen-mandarin-audio/releases/latest/download/mandarin-words-aac-48k.zip) | [![Download](https://img.shields.io/badge/⬇-download-2ea44f?style=for-the-badge)](https://github.com/carr-engineering/shenzhen-mandarin-audio/releases/latest/download/mandarin-words-opus-24k.zip) | [![Download](https://img.shields.io/badge/⬇-download-2ea44f?style=for-the-badge)](https://github.com/carr-engineering/shenzhen-mandarin-audio/releases/latest/download/mandarin-words-opus-16k.zip) |
+| Cantonese syllables — voice 1 | [![Download](https://img.shields.io/badge/⬇-download-2ea44f?style=for-the-badge)](https://github.com/carr-engineering/shenzhen-mandarin-audio/releases/latest/download/cantonese-syllables-voice1-opus-24k.zip) | [![Download](https://img.shields.io/badge/⬇-download-2ea44f?style=for-the-badge)](https://github.com/carr-engineering/shenzhen-mandarin-audio/releases/latest/download/cantonese-syllables-voice1-aac-48k.zip) | (already 24 kbps) | [![Download](https://img.shields.io/badge/⬇-download-2ea44f?style=for-the-badge)](https://github.com/carr-engineering/shenzhen-mandarin-audio/releases/latest/download/cantonese-syllables-voice1-opus-16k.zip) |
 
 <sub>Rebuilt automatically when dataset or release-workflow files change on <code>main</code> · <a href="https://github.com/carr-engineering/shenzhen-mandarin-audio/releases">all releases</a> · <a href="https://github.com/carr-engineering/shenzhen-mandarin-audio">source</a></sub>
 
@@ -23,14 +23,17 @@
 `mandarin_words_opus_24k` are derived from the 48 kbps Opus sets by
 [`scripts/encode_compact.py`](scripts/encode_compact.py): libopus at 24 kbps in speech (`voip`)
 mode, with leading and trailing silence trimmed (50 ms kept before the first and 100 ms after the
-last sound above -50 dBFS). They are about half the size of the 48 kbps sets and meant for apps
-that install the audio:
+last sound above -50 dBFS). The `_opus_16k` folders are made the same way at 16 kbps. Both are
+meant for apps that install the audio:
 
-| Set | Opus 48k | Opus 24k, silence trimmed |
-| --- | --- | --- |
-| Mandarin syllables — voice 1 | 8.6 MiB | 4.5 MiB |
-| Mandarin syllables — voice 2 | 8.4 MiB | 4.2 MiB |
-| Mandarin words | 51.5 MiB | 24.2 MiB |
+| Set | Opus 48k | Opus 24k, silence trimmed | Opus 16k, silence trimmed |
+| --- | --- | --- | --- |
+| Mandarin syllables — voice 1 | 8.6 MiB | 4.5 MiB | 3.1 MiB |
+| Mandarin syllables — voice 2 | 8.4 MiB | 4.2 MiB | 2.9 MiB |
+| Mandarin words | 51.5 MiB | 24.2 MiB | 16.8 MiB |
+| Cantonese syllables — voice 1 | – | 18.3 MiB (original, not trimmed) | 12.5 MiB (not trimmed) |
+
+`cantonese_syllables_voice1_opus_16k` is re-encoded from the original 24 kbps files, the best copy there is.
 
 They are a second lossy generation of the 48 kbps files (the original MP3/WAV sources are not
 kept here), so prefer the 48 kbps sets where size does not matter. Rerun the script after a 48 kbps
@@ -125,10 +128,11 @@ listing for `q5` and not for `ch5`, the voice-1 file was corrected to `q5`.
 | Edition | Flat filename example | Audio files | Audio size |
 | --- | --- | ---: | ---: |
 | Original Opus 24k | `cantonese_syllables_voice1_opus_24k/gaa3.opus` | 5,358 | 19,218,618 bytes (18.33 MiB) |
+| Opus 16k | `cantonese_syllables_voice1_opus_16k/gaa3.opus` | 5,358 | 13,093,307 bytes (12.49 MiB) |
 | AAC 48k | `cantonese_syllables_voice1_aac_48k/gaa3.m4a` | 5,358 | 45,852,769 bytes (43.73 MiB) |
 
 Sizes sum the audio files only, excluding license files, filesystem overhead,
-ZIP compression and Git history. Both editions use the same set of filenames.
+ZIP compression and Git history. All editions use the same set of filenames.
 Use the numbered Jyutping directly; there is **no manifest**, spelling-alias
 layer, synthesized word set, or fallback audio from another dataset.
 

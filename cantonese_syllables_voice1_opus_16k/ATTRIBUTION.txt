@@ -1,0 +1,14 @@
+Cantonese syllable recordings — 粵音資料集叢 (Jyut.net)
+
+Attribution: 粵音資料集叢
+Source: https://github.com/jyutnet/jyutnet-cantonese-syllables
+Pinned revision: 4f4204b03a3694cb4451ffeda064bc1e6c71629f
+License: Creative Commons Attribution-ShareAlike 4.0 International
+https://creativecommons.org/licenses/by-sa/4.0/
+Full legal text: CC-BY-SA-4.0.txt (included in this directory)
+
+Speaker: native Hong Kong male, upstream speaker ID kt (voice 1 here).
+Filenames preserve the upstream Jyutping syllable and tone; directories flattened.
+This folder: the original 24 kbps Ogg Opus files re-encoded at 16 kbps, mono, in speech mode
+(scripts/encode_compact.py). No trimming, normalization, spelling corrections or gap substitutions.
+This repository is not affiliated with the original provider.

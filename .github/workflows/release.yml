@@ -14,6 +14,10 @@ on:
       - "mandarin_syllables_voice2_opus_24k/**"
       - "mandarin_words_opus_24k/**"
       - "cantonese_syllables_voice1_opus_24k/**"
+      - "mandarin_syllables_voice1_opus_16k/**"
+      - "mandarin_syllables_voice2_opus_16k/**"
+      - "mandarin_words_opus_16k/**"
+      - "cantonese_syllables_voice1_opus_16k/**"
       - "cantonese_syllables_voice1_aac_48k/**"
       - ".github/workflows/release.yml"
   workflow_dispatch:
@@ -40,6 +44,10 @@ jobs:
           zip -r dist/mandarin-syllables-voice2-opus-24k.zip mandarin_syllables_voice2_opus_24k
           zip -r dist/mandarin-words-opus-24k.zip mandarin_words_opus_24k
           zip -r dist/cantonese-syllables-voice1-opus-24k.zip cantonese_syllables_voice1_opus_24k
+          zip -r dist/mandarin-syllables-voice1-opus-16k.zip mandarin_syllables_voice1_opus_16k
+          zip -r dist/mandarin-syllables-voice2-opus-16k.zip mandarin_syllables_voice2_opus_16k
+          zip -r dist/mandarin-words-opus-16k.zip mandarin_words_opus_16k
+          zip -r dist/cantonese-syllables-voice1-opus-16k.zip cantonese_syllables_voice1_opus_16k
           zip -r dist/cantonese-syllables-voice1-aac-48k.zip cantonese_syllables_voice1_aac_48k
 
       - name: Compute version tag

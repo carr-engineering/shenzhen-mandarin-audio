@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Build the compact Opus sets: 24 kbps speech encoding with leading and trailing silence trimmed.
+"""Build the compact Opus sets: 24 and 16 kbps speech encoding with leading and trailing silence trimmed.
 
 Requires Python 3, ffmpeg (with libopus) and ffprobe. Each compact folder is derived from the
-48 kbps Opus folder of the same set; the source folders are never modified. A file is re-encoded
+best Opus folder of the same set (48 kbps; Cantonese exists at 24 kbps only and is not trimmed);
+the source folders are never modified. A file is re-encoded
 only when its output is missing or older than its source, so the script can be rerun after a
 source changes.
 
@@ -22,12 +23,16 @@ import subprocess
 import tempfile
 
 ROOT = Path(__file__).resolve().parents[1]
-SETS = {
-    'mandarin_syllables_voice1_opus_48k': 'mandarin_syllables_voice1_opus_24k',
-    'mandarin_syllables_voice2_opus_48k': 'mandarin_syllables_voice2_opus_24k',
-    'mandarin_words_opus_48k': 'mandarin_words_opus_24k',
-}
-BITRATE = '24k'
+# (source, output, bitrate, trim)
+SETS = [
+    ('mandarin_syllables_voice1_opus_48k', 'mandarin_syllables_voice1_opus_24k', '24k', True),
+    ('mandarin_syllables_voice2_opus_48k', 'mandarin_syllables_voice2_opus_24k', '24k', True),
+    ('mandarin_words_opus_48k', 'mandarin_words_opus_24k', '24k', True),
+    ('mandarin_syllables_voice1_opus_48k', 'mandarin_syllables_voice1_opus_16k', '16k', True),
+    ('mandarin_syllables_voice2_opus_48k', 'mandarin_syllables_voice2_opus_16k', '16k', True),
+    ('mandarin_words_opus_48k', 'mandarin_words_opus_16k', '16k', True),
+    ('cantonese_syllables_voice1_opus_24k', 'cantonese_syllables_voice1_opus_16k', '16k', False),
+]
 TRIM = ('silenceremove=start_periods=1:start_threshold=-50dB:start_silence=0.05,'
         'areverse,'
         'silenceremove=start_periods=1:start_threshold=-50dB:start_silence=0.1,'
@@ -44,16 +49,16 @@ def duration(path: Path) -> float:
     return float(info['format']['duration'])
 
 
-def encode(source: Path, dest: Path) -> tuple[float, float]:
+def encode(source: Path, dest: Path, bitrate: str, trimmed: bool) -> tuple[float, float]:
     """Encodes [source] into [dest]; returns (source seconds, output seconds)."""
     with tempfile.TemporaryDirectory() as temp:
         out = Path(temp) / dest.name
-        for trim in (True, False):
+        for trim in ((True, False) if trimmed else (False,)):
             args = ['ffmpeg', '-v', 'error', '-xerror', '-y', '-threads', '1', '-i', str(source)]
             if trim:
                 args += ['-af', TRIM]
-            args += ['-map_metadata', '-1', '-vn', '-ac', '1', '-c:a', 'libopus', '-b:a', BITRATE,
-                     '-application', 'voip', str(out)]
+            args += ['-map_metadata', '-1', '-vn', '-ac', '1', '-c:a', 'libopus', '-b:a', bitrate,
+                     '-application', 'voip', '-fflags', '+bitexact', '-flags:a', '+bitexact', str(out)]
             run(*args)
             if not trim or duration(out) >= MIN_SECONDS:
                 break
@@ -70,7 +75,7 @@ def main() -> None:
         if not shutil.which(program):
             parser.error(f'{program} is required')
 
-    for src_name, dst_name in SETS.items():
+    for src_name, dst_name, bitrate, trimmed in SETS:
         src, dst = ROOT / src_name, ROOT / dst_name
         sources = sorted(src.glob('*.opus'))
         if args.check:
@@ -85,12 +90,12 @@ def main() -> None:
         todo = [p for p in sources if not (dst / p.name).exists() or (dst / p.name).stat().st_mtime < p.stat().st_mtime]
         before = after = 0.0
         with concurrent.futures.ThreadPoolExecutor(max_workers=args.workers) as pool:
-            for i, (a, b) in enumerate(pool.map(lambda p: encode(p, dst / p.name), todo), 1):
+            for i, (a, b) in enumerate(pool.map(lambda p: encode(p, dst / p.name, bitrate, trimmed), todo), 1):
                 before += a
                 after += b
                 if i % 1000 == 0:
                     print(f'{dst_name}: {i}/{len(todo)}', flush=True)
-        for extra in ('ATTRIBUTION.txt', 'LICENSE', 'LICENSE.txt', 'README.md'):
+        for extra in ('CC-BY-SA-4.0.txt', 'LICENSE', 'LICENSE.txt', 'README.md'):
             if (src / extra).exists():
                 shutil.copyfile(src / extra, dst / extra)
         size_src = sum(p.stat().st_size for p in sources)
